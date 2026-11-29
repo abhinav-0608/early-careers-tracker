@@ -113,7 +113,7 @@
     },
     "boards-api.greenhouse.io": {
       "crawl_delay": null,
-      "fetched_at": "2026-11-28T18:31:00+00:00",
+      "fetched_at": "2026-11-29T18:31:00+00:00",
       "rules": [
         "Disallow: /embed/"
       ]
@@ -162,14 +162,6 @@
       "rules": [
         "Allow: /G-Research/",
         "Allow: /GRPlacements/",
-        "Disallow: /refreshFacet/"
-      ]
-    },
-    "intel.wd1.myworkdayjobs.com": {
-      "crawl_delay": null,
-      "fetched_at": "2026-11-22T18:30:00+00:00",
-      "rules": [
-        "Allow: /External/",
         "Disallow: /refreshFacet/"
       ]
     },
@@ -229,16 +221,6 @@
         "Allow: /Datorama/",
         "Allow: /Heroku/",
         "Allow: /Slack/",
-        "Disallow: /refreshFacet/"
-      ]
-    },
-    "sonyglobal.wd1.myworkdayjobs.com": {
-      "crawl_delay": null,
-      "fetched_at": "2026-11-22T18:30:00+00:00",
-      "rules": [
-        "Allow: /SonyGlobalCareers/",
-        "Allow: /SonyJapanCareers/",
-        "Allow: /Sony_Europe_Careers/",
         "Disallow: /refreshFacet/"
       ]
     },
