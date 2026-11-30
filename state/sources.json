@@ -1,7 +1,6 @@
 {
   "alert_groups": {
     "Greenhouse: failing (HTTP 404)": "2026-11-30T18:01:10+00:00",
-    "Microsoft: rate limited (429)": "2026-11-29T21:01:10+00:00",
     "Workday: blocked (Cloudflare 429)": "2026-11-30T10:31:01+00:00"
   },
   "pauses": {
@@ -924,11 +923,11 @@
     },
     "custom:microsoft": {
       "alerted": false,
-      "consecutive_failures": 2,
+      "consecutive_failures": 0,
       "empty_runs": 0,
-      "failing_since": "2026-11-30T19:31:05+00:00",
+      "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-11-30T18:31:00+00:00",
+      "interval_polled_at": "2026-11-30T21:01:00+00:00",
       "last_alert_at": null
     },
     "greenhouse:abnormal-ai": {
