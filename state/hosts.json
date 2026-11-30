@@ -9,8 +9,8 @@
       "strikes": 10
     },
     "wd103.myworkdayjobs.com": {
-      "retry_at": "2026-11-30T02:30:57+00:00",
-      "strikes": 10
+      "retry_at": "2026-11-30T08:30:57+00:00",
+      "strikes": 11
     },
     "wd108.myworkdayjobs.com": {
       "retry_at": "2026-11-30T05:01:09+00:00",
@@ -52,7 +52,7 @@
     },
     "apple.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-11-29T02:30:00+00:00",
+      "fetched_at": "2026-11-30T02:30:00+00:00",
       "rules": [
         "Disallow: /*shop/browse/overlay/*",
         "Disallow: /*shop/iphone/payments/overlay/*",
@@ -176,7 +176,7 @@
     },
     "jobs.apple.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-11-29T02:30:00+00:00",
+      "fetched_at": "2026-11-30T02:30:00+00:00",
       "rules": []
     },
     "morganstanley.tal.net": {
