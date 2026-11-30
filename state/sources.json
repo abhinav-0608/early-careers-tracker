@@ -1,5 +1,6 @@
 {
   "alert_groups": {
+    "Greenhouse: failing (HTTP 404)": "2026-11-30T18:01:10+00:00",
     "Microsoft: rate limited (429)": "2026-11-29T21:01:10+00:00",
     "Workday: blocked (Cloudflare 429)": "2026-11-30T10:31:01+00:00"
   },
@@ -923,9 +924,9 @@
     },
     "custom:microsoft": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-11-30T18:01:10+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-11-30T17:01:00+00:00",
       "last_alert_at": null
@@ -2099,12 +2100,12 @@
       "last_alert_at": null
     },
     "greenhouse:xai": {
-      "alerted": false,
-      "consecutive_failures": 1,
+      "alerted": true,
+      "consecutive_failures": 2,
       "empty_runs": 0,
       "failing_since": "2026-11-30T17:45:46+00:00",
       "has_returned_jobs": true,
-      "last_alert_at": null
+      "last_alert_at": "2026-11-30T18:01:10+00:00"
     },
     "greenhouse:xtx-markets": {
       "alerted": false,
