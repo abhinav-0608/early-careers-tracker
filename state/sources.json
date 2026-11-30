@@ -922,13 +922,13 @@
       "last_alert_at": null
     },
     "custom:microsoft": {
-      "alerted": true,
-      "consecutive_failures": 3,
+      "alerted": false,
+      "consecutive_failures": 0,
       "empty_runs": 0,
-      "failing_since": "2026-11-29T17:30:55+00:00",
+      "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-11-29T16:31:00+00:00",
-      "last_alert_at": "2026-11-29T21:01:10+00:00"
+      "interval_polled_at": "2026-11-30T07:01:00+00:00",
+      "last_alert_at": null
     },
     "greenhouse:abnormal-ai": {
       "alerted": false,
