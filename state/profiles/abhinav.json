@@ -330,7 +330,7 @@
     "workday:mufg": "e574528ec087c1a7",
     "workday:nasdaq": "e574528ec087c1a7",
     "workday:northern-trust": "e574528ec087c1a7",
-    "workday:nvidia": "e574528ec087c1a7",
+    "workday:nvidia": "10b0cf2721ab4e39",
     "workday:paypal": "e574528ec087c1a7",
     "workday:postman": "e574528ec087c1a7",
     "workday:proofpoint": "e574528ec087c1a7",
@@ -785,28 +785,19 @@
       "tries": 1
     },
     "workday:nvidia:JR2025559": {
-      "status": "unknown",
-      "tries": 2
+      "status": "unclear"
     },
     "workday:nvidia:JR2026170": {
-      "status": "unknown",
-      "tries": 2
+      "status": "unclear"
     },
     "workday:nvidia:JR2026177": {
-      "status": "unknown",
-      "tries": 2
-    },
-    "workday:nvidia:JR2027829": {
-      "status": "unknown",
-      "tries": 1
+      "status": "unclear"
     },
     "workday:nvidia:JR2029243-1": {
-      "status": "unknown",
-      "tries": 2
+      "status": "unclear"
     },
     "workday:nvidia:JR2030226": {
-      "status": "unknown",
-      "tries": 2
+      "status": "unclear"
     }
   },
   "eligibility_rules": "9bc7b15a981f5c27",
