@@ -1,7 +1,6 @@
 {
   "alert_groups": {
-    "Microsoft: rate limited (429)": "2026-11-29T21:01:10+00:00",
-    "Workday: blocked (Cloudflare 429)": "2026-11-29T09:31:05+00:00"
+    "Microsoft: rate limited (429)": "2026-11-29T21:01:10+00:00"
   },
   "pauses": {
     "workday": {
