@@ -1,9 +1,5 @@
 {
   "backoff": {
-    "apply.careers.microsoft.com": {
-      "retry_at": "2026-11-30T10:30:59+00:00",
-      "strikes": 2
-    },
     "wd1.myworkdayjobs.com": {
       "retry_at": "2026-11-30T15:30:59+00:00",
       "strikes": 12
@@ -17,8 +13,8 @@
       "strikes": 4
     },
     "wd12.myworkdayjobs.com": {
-      "retry_at": "2026-11-30T10:31:04+00:00",
-      "strikes": 8
+      "retry_at": "2026-11-30T16:31:01+00:00",
+      "strikes": 9
     },
     "wd3.myworkdayjobs.com": {
       "retry_at": "2026-11-30T14:15:47+00:00",
