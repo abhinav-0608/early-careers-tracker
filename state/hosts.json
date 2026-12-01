@@ -58,7 +58,7 @@
     },
     "apply.careers.hsbc.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-11-30T23:15:00+00:00",
+      "fetched_at": "2026-12-01T23:15:00+00:00",
       "rules": [
         "Disallow: /applybutton/",
         "Disallow: /talentcommunity/",
