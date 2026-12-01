@@ -740,6 +740,17 @@
       "status": "ineligible",
       "why": "Students in their penultimate year of university with an anticipated graduation date of Oc…"
     },
+    "talnet:jefferies:2059": {
+      "status": "ineligible",
+      "why": "…kground and be completing the junior year of a four-year Bachelor's degree or equivalent p…"
+    },
+    "talnet:jefferies:2060": {
+      "status": "unclear"
+    },
+    "talnet:jefferies:2061": {
+      "status": "ineligible",
+      "why": "…kground and be completing the junior year of a four-year Bachelor's degree or equivalent p…"
+    },
     "talnet:morgan-stanley:20936": {
       "status": "unclear"
     },
