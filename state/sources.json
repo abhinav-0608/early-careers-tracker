@@ -183,7 +183,7 @@
     },
     "ashby:cursor": {
       "alerted": true,
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "empty_runs": 0,
       "failing_since": "2026-11-30T23:45:43+00:00",
       "has_returned_jobs": true,
