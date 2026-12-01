@@ -13,20 +13,20 @@
       "strikes": 6
     },
     "wd108.myworkdayjobs.com": {
-      "retry_at": "2026-12-01T08:01:11+00:00",
-      "strikes": 4
+      "retry_at": "2026-12-01T08:31:21+00:00",
+      "strikes": 1
     },
     "wd12.myworkdayjobs.com": {
-      "retry_at": "2026-12-01T08:01:10+00:00",
-      "strikes": 3
+      "retry_at": "2026-12-01T12:01:21+00:00",
+      "strikes": 4
     },
     "wd3.myworkdayjobs.com": {
       "retry_at": "2026-12-01T08:15:39+00:00",
       "strikes": 14
     },
     "wd5.myworkdayjobs.com": {
-      "retry_at": "2026-12-01T08:01:08+00:00",
-      "strikes": 5
+      "retry_at": "2026-12-01T14:01:21+00:00",
+      "strikes": 6
     }
   },
   "robots": {
@@ -128,7 +128,7 @@
     },
     "expedia.wd108.myworkdayjobs.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-11-30T05:01:00+00:00",
+      "fetched_at": "2026-12-01T08:01:00+00:00",
       "rules": [
         "Allow: /search/",
         "Disallow: /private/",
