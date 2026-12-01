@@ -1,8 +1,8 @@
 {
   "backoff": {
     "wd1.myworkdayjobs.com": {
-      "retry_at": "2026-12-01T03:30:56+00:00",
-      "strikes": 14
+      "retry_at": "2026-12-01T04:00:54+00:00",
+      "strikes": 1
     },
     "wd103.myworkdayjobs.com": {
       "retry_at": "2026-12-01T04:01:12+00:00",
@@ -146,6 +146,14 @@
       "rules": [
         "Allow: /G-Research/",
         "Allow: /GRPlacements/",
+        "Disallow: /refreshFacet/"
+      ]
+    },
+    "intel.wd1.myworkdayjobs.com": {
+      "crawl_delay": null,
+      "fetched_at": "2026-12-01T03:30:00+00:00",
+      "rules": [
+        "Allow: /External/",
         "Disallow: /refreshFacet/"
       ]
     },
