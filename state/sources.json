@@ -3,7 +3,8 @@
     "Ashby: failing (HTTP 404)": "2026-12-01T00:01:20+00:00",
     "Greenhouse: failing (HTTP 404)": "2026-11-30T18:01:10+00:00",
     "Microsoft: rate limited (429)": "2026-12-01T07:01:11+00:00",
-    "Workday: blocked (Cloudflare 429)": "2026-12-01T10:31:03+00:00"
+    "Workday: blocked (Cloudflare 429)": "2026-12-01T10:31:03+00:00",
+    "tal.net: failing (error)": "2026-12-01T16:45:43+00:00"
   },
   "pauses": {
     "workday": {
@@ -2256,12 +2257,12 @@
       "last_alert_at": null
     },
     "talnet:bank-of-america": {
-      "alerted": false,
-      "consecutive_failures": 1,
+      "alerted": true,
+      "consecutive_failures": 2,
       "empty_runs": 0,
       "failing_since": "2026-12-01T16:31:04+00:00",
       "has_returned_jobs": true,
-      "last_alert_at": null
+      "last_alert_at": "2026-12-01T16:45:43+00:00"
     },
     "talnet:jefferies": {
       "alerted": false,
