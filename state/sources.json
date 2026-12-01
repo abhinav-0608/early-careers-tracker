@@ -2101,7 +2101,7 @@
     },
     "greenhouse:xai": {
       "alerted": true,
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "empty_runs": 0,
       "failing_since": "2026-12-01T01:15:47+00:00",
       "has_returned_jobs": true,
