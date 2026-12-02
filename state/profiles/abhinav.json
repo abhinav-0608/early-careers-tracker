@@ -1090,7 +1090,7 @@
       "fields": [],
       "fingerprint": "bank-of-america|bank of america early insights event|",
       "first_seen": "2026-11-15T19:15:50+00:00",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "locations": [],
       "missing_runs": 0,
       "notified": true,
@@ -1112,7 +1112,7 @@
       ],
       "fingerprint": "bank-of-america|2027 spring insight global markets london|london",
       "first_seen": "2026-11-20T08:01:07+00:00",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "locations": [
         "London"
       ],
@@ -1134,7 +1134,7 @@
       "fields": [],
       "fingerprint": "bank-of-america|2027 spring insight global payments solutions enterprise credit london|london",
       "first_seen": "2026-11-20T08:01:07+00:00",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "locations": [
         "London"
       ],
@@ -1158,7 +1158,7 @@
       ],
       "fingerprint": "bank-of-america|2027 spring insight operations technology finance chester|chester",
       "first_seen": "2026-11-20T08:01:07+00:00",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-02",
       "locations": [
         "Chester"
       ],
