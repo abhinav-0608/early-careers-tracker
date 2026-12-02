@@ -2480,7 +2480,7 @@
     },
     "workday:expedia": {
       "alerted": false,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "empty_runs": 0,
       "failing_since": "2026-12-02T03:01:05+00:00",
       "has_returned_jobs": true,
@@ -2498,7 +2498,7 @@
     },
     "workday:factset": {
       "alerted": false,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "empty_runs": 0,
       "failing_since": "2026-12-02T03:01:05+00:00",
       "has_returned_jobs": true,
