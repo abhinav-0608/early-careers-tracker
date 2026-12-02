@@ -1,32 +1,28 @@
 {
   "backoff": {
-    "apply.careers.microsoft.com": {
-      "retry_at": "2026-12-02T00:01:11+00:00",
-      "strikes": 4
-    },
     "wd1.myworkdayjobs.com": {
-      "retry_at": "2026-12-02T00:01:18+00:00",
-      "strikes": 5
+      "retry_at": "2026-12-02T06:01:16+00:00",
+      "strikes": 6
     },
     "wd103.myworkdayjobs.com": {
       "retry_at": "2026-12-02T04:01:06+00:00",
       "strikes": 9
     },
     "wd108.myworkdayjobs.com": {
-      "retry_at": "2026-12-02T00:00:55+00:00",
-      "strikes": 1
+      "retry_at": "2026-12-02T01:01:16+00:00",
+      "strikes": 2
     },
     "wd12.myworkdayjobs.com": {
-      "retry_at": "2026-12-02T00:00:55+00:00",
-      "strikes": 1
+      "retry_at": "2026-12-02T01:01:16+00:00",
+      "strikes": 2
     },
     "wd3.myworkdayjobs.com": {
       "retry_at": "2026-12-02T02:15:43+00:00",
       "strikes": 17
     },
     "wd5.myworkdayjobs.com": {
-      "retry_at": "2026-12-02T00:00:55+00:00",
-      "strikes": 1
+      "retry_at": "2026-12-02T01:01:16+00:00",
+      "strikes": 2
     }
   },
   "robots": {
