@@ -1,9 +1,5 @@
 {
   "backoff": {
-    "apply.workable.com": {
-      "retry_at": "2026-12-02T04:30:59+00:00",
-      "strikes": 1
-    },
     "wd1.myworkdayjobs.com": {
       "retry_at": "2026-12-02T06:01:16+00:00",
       "strikes": 6
@@ -99,7 +95,7 @@
     },
     "bankcampuscareers.tal.net": {
       "crawl_delay": 10.0,
-      "fetched_at": "2026-12-01T04:45:00+00:00",
+      "fetched_at": "2026-12-02T04:45:00+00:00",
       "rules": [
         "Disallow: /*/agent/",
         "Disallow: /*/ats/",
@@ -172,7 +168,7 @@
     },
     "jefferies.tal.net": {
       "crawl_delay": 10.0,
-      "fetched_at": "2026-12-01T04:45:00+00:00",
+      "fetched_at": "2026-12-02T04:45:00+00:00",
       "rules": [
         "Disallow: /*/agent/",
         "Disallow: /*/ats/",
@@ -186,7 +182,7 @@
     },
     "morganstanley.tal.net": {
       "crawl_delay": 10.0,
-      "fetched_at": "2026-12-01T04:45:00+00:00",
+      "fetched_at": "2026-12-02T04:45:00+00:00",
       "rules": [
         "Disallow: /*/agent/",
         "Disallow: /*/ats/",
@@ -195,7 +191,7 @@
     },
     "nomuracampus.tal.net": {
       "crawl_delay": 10.0,
-      "fetched_at": "2026-12-01T04:45:00+00:00",
+      "fetched_at": "2026-12-02T04:45:00+00:00",
       "rules": [
         "Disallow: /*/agent/",
         "Disallow: /*/ats/",
