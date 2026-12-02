@@ -108,14 +108,14 @@
     },
     "careers.amd.com": {
       "crawl_delay": 5.0,
-      "fetched_at": "2026-12-01T09:30:00+00:00",
+      "fetched_at": "2026-12-02T09:31:00+00:00",
       "rules": [
         "Allow: /"
       ]
     },
     "careers.smartrecruiters.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-01T09:30:00+00:00",
+      "fetched_at": "2026-12-02T09:31:00+00:00",
       "rules": []
     },
     "community.workday.com": {
@@ -239,7 +239,7 @@
     },
     "www.amazon.jobs": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-01T09:30:00+00:00",
+      "fetched_at": "2026-12-02T09:31:00+00:00",
       "rules": [
         "Disallow: /internal",
         "Disallow: /en/internal",
@@ -257,7 +257,7 @@
     },
     "www.google.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-01T09:30:00+00:00",
+      "fetched_at": "2026-12-02T09:31:00+00:00",
       "rules": [
         "Disallow: /search",
         "Allow: /search/about",
