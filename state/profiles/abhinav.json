@@ -817,7 +817,7 @@
   "jobs": {
     "custom:hsbc:1a4a623890fc4f26": {
       "aliases": [],
-      "closed_at": null,
+      "closed_at": "2026-12-02",
       "company": "hsbc",
       "eligibility": "(private)",
       "fields": [
@@ -827,19 +827,19 @@
       "first_seen": "2026-11-16T23:13:40+00:00",
       "last_seen": "2026-12-02",
       "locations": [],
-      "missing_runs": 1,
+      "missing_runs": 0,
       "notified": true,
       "posted_at": null,
       "region": "uk",
       "role_type": "insight",
       "source": "custom",
-      "status": "open",
+      "status": "closed",
       "title": "",
       "url": ""
     },
     "custom:hsbc:3731fb09f8df59c1": {
       "aliases": [],
-      "closed_at": null,
+      "closed_at": "2026-12-02",
       "company": "hsbc",
       "eligibility": "(private)",
       "fields": [
@@ -849,13 +849,13 @@
       "first_seen": "2026-11-16T23:13:40+00:00",
       "last_seen": "2026-12-02",
       "locations": [],
-      "missing_runs": 1,
+      "missing_runs": 0,
       "notified": true,
       "posted_at": null,
       "region": "uk",
       "role_type": "insight",
       "source": "custom",
-      "status": "open",
+      "status": "closed",
       "title": "",
       "url": ""
     },
