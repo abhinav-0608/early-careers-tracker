@@ -877,7 +877,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-02T12:31:00+00:00",
+      "interval_polled_at": "2026-12-02T13:31:00+00:00",
       "last_alert_at": null
     },
     "custom:amd": {
@@ -886,7 +886,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-02T12:31:00+00:00",
+      "interval_polled_at": "2026-12-02T13:31:00+00:00",
       "last_alert_at": null
     },
     "custom:apple": {
@@ -895,7 +895,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-02T12:31:00+00:00",
+      "interval_polled_at": "2026-12-02T13:31:00+00:00",
       "last_alert_at": null
     },
     "custom:google": {
@@ -904,7 +904,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-02T12:31:00+00:00",
+      "interval_polled_at": "2026-12-02T13:31:00+00:00",
       "last_alert_at": null
     },
     "custom:google-deepmind": {
@@ -913,7 +913,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": false,
-      "interval_polled_at": "2026-12-02T12:31:00+00:00",
+      "interval_polled_at": "2026-12-02T13:31:00+00:00",
       "last_alert_at": null
     },
     "custom:hsbc": {
@@ -2235,7 +2235,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-02T12:31:00+00:00",
+      "interval_polled_at": "2026-12-02T13:31:00+00:00",
       "last_alert_at": null
     },
     "smartrecruiters:canva": {
@@ -2244,7 +2244,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-02T12:31:00+00:00",
+      "interval_polled_at": "2026-12-02T13:31:00+00:00",
       "last_alert_at": null
     },
     "smartrecruiters:servicenow": {
@@ -2253,7 +2253,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-02T12:31:00+00:00",
+      "interval_polled_at": "2026-12-02T13:31:00+00:00",
       "last_alert_at": null
     },
     "talnet:bank-of-america": {
@@ -2351,13 +2351,13 @@
       "last_alert_at": "2026-11-23T06:31:03+00:00"
     },
     "workday:adobe": {
-      "alerted": true,
-      "consecutive_failures": 3,
+      "alerted": false,
+      "consecutive_failures": 0,
       "empty_runs": 0,
-      "failing_since": "2026-11-16T07:15:39+00:00",
+      "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-11-16T06:15:00+00:00",
-      "last_alert_at": "2026-11-20T05:01:25+00:00"
+      "interval_polled_at": "2026-12-02T13:31:00+00:00",
+      "last_alert_at": null
     },
     "workday:arctic-wolf": {
       "alerted": true,

@@ -13,7 +13,7 @@
       "strikes": 3
     },
     "wd12.myworkdayjobs.com": {
-      "retry_at": "2026-12-02T13:31:12+00:00",
+      "retry_at": "2026-12-02T14:01:00+00:00",
       "strikes": 1
     },
     "wd3.myworkdayjobs.com": {
@@ -21,7 +21,7 @@
       "strikes": 19
     },
     "wd5.myworkdayjobs.com": {
-      "retry_at": "2026-12-02T13:31:12+00:00",
+      "retry_at": "2026-12-02T14:01:00+00:00",
       "strikes": 1
     }
   },
@@ -113,6 +113,14 @@
       "crawl_delay": null,
       "fetched_at": "2026-12-02T09:31:00+00:00",
       "rules": []
+    },
+    "cisco.wd5.myworkdayjobs.com": {
+      "crawl_delay": null,
+      "fetched_at": "2026-12-02T13:31:00+00:00",
+      "rules": [
+        "Allow: /Cisco_Careers/",
+        "Disallow: /refreshFacet/"
+      ]
     },
     "community.workday.com": {
       "crawl_delay": null,

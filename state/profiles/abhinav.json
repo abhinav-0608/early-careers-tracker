@@ -772,6 +772,30 @@
     "workable:capula:A15A62A8BE": {
       "status": "unclear"
     },
+    "workday:adobe:R171519": {
+      "status": "unknown",
+      "tries": 1
+    },
+    "workday:adobe:R171666": {
+      "status": "unknown",
+      "tries": 1
+    },
+    "workday:adobe:R172064": {
+      "status": "unknown",
+      "tries": 1
+    },
+    "workday:adobe:R173000": {
+      "status": "unknown",
+      "tries": 1
+    },
+    "workday:adobe:R173015": {
+      "status": "unknown",
+      "tries": 1
+    },
+    "workday:adobe:R173345": {
+      "status": "unknown",
+      "tries": 1
+    },
     "workday:expedia:R-110545-1": {
       "status": "unknown",
       "tries": 1
