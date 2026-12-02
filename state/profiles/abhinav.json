@@ -719,11 +719,6 @@
     "talnet:jefferies:1833": {
       "status": "unclear"
     },
-    "talnet:jefferies:1933": {
-      "basis": "description: \"…rogramme is aimed at students in their first year of study (or second year of a four-year…\"",
-      "note": "",
-      "status": "eligible"
-    },
     "talnet:jefferies:2018": {
       "status": "ineligible",
       "why": "Students in their penultimate year of university with an anticipated graduation date of Oc…"
@@ -1169,7 +1164,7 @@
       "first_seen": "2026-11-15T19:15:50+00:00",
       "last_seen": "2026-12-02",
       "locations": [],
-      "missing_runs": 0,
+      "missing_runs": 1,
       "notified": true,
       "posted_at": null,
       "region": "uk",
