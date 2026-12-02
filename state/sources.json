@@ -930,7 +930,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-02T03:01:00+00:00",
+      "interval_polled_at": "2026-12-02T04:01:00+00:00",
       "last_alert_at": null
     },
     "greenhouse:abnormal-ai": {
