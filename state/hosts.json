@@ -17,16 +17,16 @@
       "strikes": 4
     },
     "wd12.myworkdayjobs.com": {
-      "retry_at": "2026-12-02T15:01:22+00:00",
-      "strikes": 2
+      "retry_at": "2026-12-02T15:31:11+00:00",
+      "strikes": 1
     },
     "wd3.myworkdayjobs.com": {
       "retry_at": "2026-12-02T20:15:46+00:00",
       "strikes": 20
     },
     "wd5.myworkdayjobs.com": {
-      "retry_at": "2026-12-02T15:01:22+00:00",
-      "strikes": 2
+      "retry_at": "2026-12-02T17:01:11+00:00",
+      "strikes": 3
     }
   },
   "robots": {
