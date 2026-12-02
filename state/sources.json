@@ -2289,54 +2289,54 @@
     },
     "workable:capula": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-02T08:45:55+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-12-02T07:45:00+00:00",
       "last_alert_at": null
     },
     "workable:hugging-face": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-02T08:45:55+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-12-02T07:45:00+00:00",
       "last_alert_at": null
     },
     "workable:portswigger": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-02T08:45:55+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-12-02T07:45:00+00:00",
       "last_alert_at": null
     },
     "workable:starling-bank": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-02T08:45:55+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-12-02T07:45:00+00:00",
       "last_alert_at": null
     },
     "workable:trail-of-bits": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-02T08:45:55+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-12-02T07:45:00+00:00",
       "last_alert_at": null
     },
     "workable:trexquant": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-02T08:45:55+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-12-02T07:45:00+00:00",
       "last_alert_at": null
