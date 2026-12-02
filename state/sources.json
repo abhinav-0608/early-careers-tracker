@@ -2,6 +2,7 @@
   "alert_groups": {
     "Ashby: failing (HTTP 404)": "2026-12-02T00:15:39+00:00",
     "Greenhouse: failing (HTTP 404)": "2026-12-01T18:01:18+00:00",
+    "Microsoft: rate limited (429)": "2026-12-02T09:01:11+00:00",
     "Workday: blocked (Cloudflare 429)": "2026-12-01T10:31:03+00:00",
     "tal.net: failing (error)": "2026-12-01T16:45:43+00:00"
   },
@@ -924,13 +925,13 @@
       "last_alert_at": null
     },
     "custom:microsoft": {
-      "alerted": false,
-      "consecutive_failures": 2,
+      "alerted": true,
+      "consecutive_failures": 3,
       "empty_runs": 0,
       "failing_since": "2026-12-02T07:31:04+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-12-02T06:30:00+00:00",
-      "last_alert_at": null
+      "last_alert_at": "2026-12-02T09:01:11+00:00"
     },
     "greenhouse:abnormal-ai": {
       "alerted": false,
@@ -2289,56 +2290,56 @@
     },
     "workable:capula": {
       "alerted": false,
-      "consecutive_failures": 1,
+      "consecutive_failures": 0,
       "empty_runs": 0,
-      "failing_since": "2026-12-02T08:45:55+00:00",
+      "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-02T07:45:00+00:00",
+      "interval_polled_at": "2026-12-02T09:01:00+00:00",
       "last_alert_at": null
     },
     "workable:hugging-face": {
       "alerted": false,
-      "consecutive_failures": 1,
+      "consecutive_failures": 0,
       "empty_runs": 0,
-      "failing_since": "2026-12-02T08:45:55+00:00",
+      "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-02T07:45:00+00:00",
+      "interval_polled_at": "2026-12-02T09:01:00+00:00",
       "last_alert_at": null
     },
     "workable:portswigger": {
       "alerted": false,
-      "consecutive_failures": 1,
+      "consecutive_failures": 0,
       "empty_runs": 0,
-      "failing_since": "2026-12-02T08:45:55+00:00",
+      "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-02T07:45:00+00:00",
+      "interval_polled_at": "2026-12-02T09:01:00+00:00",
       "last_alert_at": null
     },
     "workable:starling-bank": {
       "alerted": false,
-      "consecutive_failures": 1,
+      "consecutive_failures": 0,
       "empty_runs": 0,
-      "failing_since": "2026-12-02T08:45:55+00:00",
+      "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-02T07:45:00+00:00",
+      "interval_polled_at": "2026-12-02T09:01:00+00:00",
       "last_alert_at": null
     },
     "workable:trail-of-bits": {
       "alerted": false,
-      "consecutive_failures": 1,
+      "consecutive_failures": 0,
       "empty_runs": 0,
-      "failing_since": "2026-12-02T08:45:55+00:00",
+      "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-02T07:45:00+00:00",
+      "interval_polled_at": "2026-12-02T09:01:00+00:00",
       "last_alert_at": null
     },
     "workable:trexquant": {
       "alerted": false,
-      "consecutive_failures": 1,
+      "consecutive_failures": 0,
       "empty_runs": 0,
-      "failing_since": "2026-12-02T08:45:55+00:00",
+      "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-02T07:45:00+00:00",
+      "interval_polled_at": "2026-12-02T09:01:00+00:00",
       "last_alert_at": null
     },
     "workday:abrdn": {
