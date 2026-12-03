@@ -60,7 +60,7 @@ and its trade-offs are written up in [DESIGN.md](DESIGN.md).
 
 “prefers …”: the posting welcomes first years but names the years it would rather have.
 
-Last updated 2026-12-02.
+Last updated 2026-12-03.
 
 <details>
 <summary>69 companies in scope cannot be polled</summary>
