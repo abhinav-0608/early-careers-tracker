@@ -99,7 +99,7 @@
     },
     "bankcampuscareers.tal.net": {
       "crawl_delay": 10.0,
-      "fetched_at": "2026-12-02T04:45:00+00:00",
+      "fetched_at": "2026-12-03T04:45:00+00:00",
       "rules": [
         "Disallow: /*/agent/",
         "Disallow: /*/ats/",
@@ -180,7 +180,7 @@
     },
     "jefferies.tal.net": {
       "crawl_delay": 10.0,
-      "fetched_at": "2026-12-02T04:45:00+00:00",
+      "fetched_at": "2026-12-03T04:45:00+00:00",
       "rules": [
         "Disallow: /*/agent/",
         "Disallow: /*/ats/",
@@ -194,7 +194,7 @@
     },
     "morganstanley.tal.net": {
       "crawl_delay": 10.0,
-      "fetched_at": "2026-12-02T04:45:00+00:00",
+      "fetched_at": "2026-12-03T04:45:00+00:00",
       "rules": [
         "Disallow: /*/agent/",
         "Disallow: /*/ats/",
@@ -203,7 +203,7 @@
     },
     "nomuracampus.tal.net": {
       "crawl_delay": 10.0,
-      "fetched_at": "2026-12-02T04:45:00+00:00",
+      "fetched_at": "2026-12-03T04:45:00+00:00",
       "rules": [
         "Disallow: /*/agent/",
         "Disallow: /*/ats/",
