@@ -1,8 +1,8 @@
 {
   "backoff": {
     "apply.careers.microsoft.com": {
-      "retry_at": "2026-12-03T02:30:58+00:00",
-      "strikes": 4
+      "retry_at": "2026-12-03T08:30:57+00:00",
+      "strikes": 5
     },
     "wd1.myworkdayjobs.com": {
       "retry_at": "2026-12-03T06:01:11+00:00",
@@ -47,7 +47,7 @@
     },
     "apple.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-02T02:30:00+00:00",
+      "fetched_at": "2026-12-03T02:30:00+00:00",
       "rules": [
         "Disallow: /*shop/browse/overlay/*",
         "Disallow: /*shop/iphone/payments/overlay/*",
@@ -189,7 +189,7 @@
     },
     "jobs.apple.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-02T02:30:00+00:00",
+      "fetched_at": "2026-12-03T02:30:00+00:00",
       "rules": []
     },
     "morganstanley.tal.net": {
