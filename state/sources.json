@@ -3,6 +3,7 @@
     "Ashby: failing (HTTP 404)": "2026-12-03T00:15:43+00:00",
     "Greenhouse: failing (HTTP 404)": "2026-12-02T18:15:47+00:00",
     "Greenhouse: timing out": "2026-12-02T18:01:15+00:00",
+    "SmartRecruiters: failing (error)": "2026-12-03T16:45:48+00:00",
     "Workday: blocked (Cloudflare 429)": "2026-12-03T11:31:02+00:00"
   },
   "pauses": {
@@ -894,7 +895,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-03T15:45:00+00:00",
+      "interval_polled_at": "2026-12-03T16:45:00+00:00",
       "last_alert_at": null
     },
     "custom:google": {
@@ -2247,13 +2248,13 @@
       "last_alert_at": null
     },
     "smartrecruiters:servicenow": {
-      "alerted": false,
-      "consecutive_failures": 1,
+      "alerted": true,
+      "consecutive_failures": 2,
       "empty_runs": 0,
       "failing_since": "2026-12-03T16:30:57+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-12-03T15:31:00+00:00",
-      "last_alert_at": null
+      "last_alert_at": "2026-12-03T16:45:48+00:00"
     },
     "talnet:bank-of-america": {
       "alerted": false,
