@@ -3,7 +3,6 @@
     "Ashby: failing (HTTP 404)": "2026-12-03T00:15:43+00:00",
     "Greenhouse: failing (HTTP 404)": "2026-12-02T18:15:47+00:00",
     "Greenhouse: timing out": "2026-12-02T18:01:15+00:00",
-    "Microsoft: rate limited (429)": "2026-12-02T09:01:11+00:00",
     "Workday: blocked (Cloudflare 429)": "2026-12-02T11:01:13+00:00"
   },
   "pauses": {
