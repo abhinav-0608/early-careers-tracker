@@ -1,8 +1,8 @@
 {
   "backoff": {
     "apply.careers.microsoft.com": {
-      "retry_at": "2026-12-03T08:30:57+00:00",
-      "strikes": 5
+      "retry_at": "2026-12-03T14:30:57+00:00",
+      "strikes": 6
     },
     "wd1.myworkdayjobs.com": {
       "retry_at": "2026-12-03T12:01:15+00:00",
@@ -186,11 +186,6 @@
         "Disallow: /*/ats/",
         "Disallow: /*/channel/"
       ]
-    },
-    "jobs.apple.com": {
-      "crawl_delay": null,
-      "fetched_at": "2026-12-03T02:30:00+00:00",
-      "rules": []
     },
     "morganstanley.tal.net": {
       "crawl_delay": 10.0,
