@@ -676,10 +676,6 @@
     "lever:palantir:fd3603a9-7016-45c6-9c8d-04c9279ab85e": {
       "status": "unclear"
     },
-    "talnet:bank-of-america:15242": {
-      "basis": "insight programme; the posting does not say otherwise",
-      "status": "eligible"
-    },
     "talnet:bank-of-america:15295": {
       "basis": "spring week; the posting does not say otherwise",
       "status": "eligible"
@@ -1074,7 +1070,7 @@
       "first_seen": "2026-11-15T19:15:50+00:00",
       "last_seen": "2026-12-04",
       "locations": [],
-      "missing_runs": 0,
+      "missing_runs": 1,
       "notified": true,
       "posted_at": null,
       "region": "unclear",
