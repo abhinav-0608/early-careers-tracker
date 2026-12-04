@@ -3,8 +3,7 @@
     "Ashby: failing (HTTP 404)": "2026-12-04T00:15:43+00:00",
     "Greenhouse: failing (HTTP 404)": "2026-12-03T18:16:05+00:00",
     "Microsoft: rate limited (429)": "2026-12-03T22:01:08+00:00",
-    "SmartRecruiters: failing (error)": "2026-12-03T16:45:48+00:00",
-    "Workday: blocked (Cloudflare 429)": "2026-12-03T11:31:02+00:00"
+    "SmartRecruiters: failing (error)": "2026-12-03T16:45:48+00:00"
   },
   "pauses": {
     "workday": {
@@ -895,7 +894,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-04T10:45:00+00:00",
+      "interval_polled_at": "2026-12-04T11:45:00+00:00",
       "last_alert_at": null
     },
     "custom:google": {
