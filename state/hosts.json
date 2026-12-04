@@ -5,20 +5,20 @@
       "strikes": 3
     },
     "wd1.myworkdayjobs.com": {
-      "retry_at": "2026-12-04T05:01:07+00:00",
-      "strikes": 3
+      "retry_at": "2026-12-04T09:01:05+00:00",
+      "strikes": 4
     },
     "wd103.myworkdayjobs.com": {
       "retry_at": "2026-12-04T07:01:43+00:00",
       "strikes": 6
     },
     "wd108.myworkdayjobs.com": {
-      "retry_at": "2026-12-04T05:01:07+00:00",
-      "strikes": 3
+      "retry_at": "2026-12-04T09:01:05+00:00",
+      "strikes": 4
     },
     "wd12.myworkdayjobs.com": {
-      "retry_at": "2026-12-04T05:01:07+00:00",
-      "strikes": 3
+      "retry_at": "2026-12-04T09:01:05+00:00",
+      "strikes": 4
     },
     "wd3.myworkdayjobs.com": {
       "retry_at": "2026-12-04T08:15:42+00:00",
