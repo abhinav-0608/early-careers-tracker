@@ -934,8 +934,8 @@
       "last_alert_at": null
     },
     "greenhouse:abnormal-ai": {
-      "alerted": false,
-      "consecutive_failures": 1,
+      "alerted": true,
+      "consecutive_failures": 2,
       "empty_runs": 0,
       "failing_since": "2026-12-04T17:01:09+00:00",
       "has_returned_jobs": true,
