@@ -50,12 +50,6 @@ and its trade-offs are written up in [DESIGN.md](DESIGN.md).
 |---|---|---|---|---|
 | Bank of America | 2027 Spring Insight – Operations, Technology & Finance – Chester ✅ | Chester | 2026-11-20 | [Apply](https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/1/opp/15299-2027-Spring-Insight-Operations-Technology-Finance-Chester/en-GB) |
 
-#### Insight programme
-
-| Company | Role | Location | First seen | |
-|---|---|---|---|---|
-| Bank of America | Bank of America / Early Insights Event ✅ | Unclear | 2026-11-15 | [Apply](https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/2/opp/15242-Bank-of-America-Early-Insights-Event/en-GB) |
-
 ✅ the posting says first-year students can apply.
 
 “prefers …”: the posting welcomes first years but names the years it would rather have.
