@@ -1,20 +1,20 @@
 {
   "backoff": {
     "wd1.myworkdayjobs.com": {
-      "retry_at": "2026-12-04T01:31:08+00:00",
-      "strikes": 2
+      "retry_at": "2026-12-04T02:01:00+00:00",
+      "strikes": 1
     },
     "wd103.myworkdayjobs.com": {
       "retry_at": "2026-12-04T07:01:43+00:00",
       "strikes": 6
     },
     "wd108.myworkdayjobs.com": {
-      "retry_at": "2026-12-04T01:31:43+00:00",
+      "retry_at": "2026-12-04T02:01:00+00:00",
       "strikes": 1
     },
     "wd12.myworkdayjobs.com": {
-      "retry_at": "2026-12-04T01:30:54+00:00",
-      "strikes": 4
+      "retry_at": "2026-12-04T02:01:00+00:00",
+      "strikes": 1
     },
     "wd3.myworkdayjobs.com": {
       "retry_at": "2026-12-04T02:15:46+00:00",
@@ -238,6 +238,16 @@
         "Allow: /Datorama/",
         "Allow: /Heroku/",
         "Allow: /Slack/",
+        "Disallow: /refreshFacet/"
+      ]
+    },
+    "sonyglobal.wd1.myworkdayjobs.com": {
+      "crawl_delay": null,
+      "fetched_at": "2026-12-04T01:31:00+00:00",
+      "rules": [
+        "Allow: /SonyGlobalCareers/",
+        "Allow: /SonyJapanCareers/",
+        "Allow: /Sony_Europe_Careers/",
         "Disallow: /refreshFacet/"
       ]
     },

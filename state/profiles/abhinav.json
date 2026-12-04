@@ -793,6 +793,14 @@
     },
     "workday:nvidia:JR2030226": {
       "status": "unclear"
+    },
+    "workday:sony:JR-119784": {
+      "status": "unknown",
+      "tries": 1
+    },
+    "workday:sony:JR-119975": {
+      "status": "unknown",
+      "tries": 1
     }
   },
   "eligibility_rules": "9bc7b15a981f5c27",

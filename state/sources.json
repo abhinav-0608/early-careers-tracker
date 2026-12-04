@@ -877,7 +877,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-04T00:31:00+00:00",
+      "interval_polled_at": "2026-12-04T01:31:00+00:00",
       "last_alert_at": null
     },
     "custom:amd": {
@@ -886,7 +886,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-04T00:31:00+00:00",
+      "interval_polled_at": "2026-12-04T01:31:00+00:00",
       "last_alert_at": null
     },
     "custom:apple": {
@@ -904,7 +904,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-04T00:31:00+00:00",
+      "interval_polled_at": "2026-12-04T01:31:00+00:00",
       "last_alert_at": null
     },
     "custom:google-deepmind": {
@@ -913,7 +913,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": false,
-      "interval_polled_at": "2026-12-04T00:31:00+00:00",
+      "interval_polled_at": "2026-12-04T01:31:00+00:00",
       "last_alert_at": null
     },
     "custom:hsbc": {
@@ -2235,7 +2235,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-04T00:31:00+00:00",
+      "interval_polled_at": "2026-12-04T01:31:00+00:00",
       "last_alert_at": null
     },
     "smartrecruiters:canva": {
@@ -2244,7 +2244,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-04T00:31:00+00:00",
+      "interval_polled_at": "2026-12-04T01:31:00+00:00",
       "last_alert_at": null
     },
     "smartrecruiters:servicenow": {
@@ -2787,12 +2787,13 @@
       "last_alert_at": "2026-12-01T10:31:03+00:00"
     },
     "workday:sony": {
-      "alerted": true,
-      "consecutive_failures": 3,
+      "alerted": false,
+      "consecutive_failures": 0,
       "empty_runs": 0,
-      "failing_since": "2026-11-16T07:01:09+00:00",
+      "failing_since": null,
       "has_returned_jobs": true,
-      "last_alert_at": "2026-12-01T10:31:03+00:00"
+      "interval_polled_at": "2026-12-04T01:31:00+00:00",
+      "last_alert_at": null
     },
     "workday:sp-global": {
       "alerted": true,
