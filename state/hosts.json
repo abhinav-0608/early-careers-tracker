@@ -144,15 +144,6 @@
         "Disallow: /refreshFacet/"
       ]
     },
-    "fil.wd3.myworkdayjobs.com": {
-      "crawl_delay": null,
-      "fetched_at": "2026-11-28T12:45:00+00:00",
-      "rules": [
-        "Allow: /001/",
-        "Allow: /fidelitycanada/",
-        "Disallow: /refreshFacet/"
-      ]
-    },
     "gresearch.wd103.myworkdayjobs.com": {
       "crawl_delay": null,
       "fetched_at": "2026-12-03T11:31:00+00:00",
