@@ -878,7 +878,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-05T20:30:00+00:00",
+      "interval_polled_at": "2026-12-05T21:30:00+00:00",
       "last_alert_at": null
     },
     "custom:amd": {
@@ -887,7 +887,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-05T20:30:00+00:00",
+      "interval_polled_at": "2026-12-05T21:30:00+00:00",
       "last_alert_at": null
     },
     "custom:apple": {
@@ -905,7 +905,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-05T20:30:00+00:00",
+      "interval_polled_at": "2026-12-05T21:30:00+00:00",
       "last_alert_at": null
     },
     "custom:google-deepmind": {
@@ -914,7 +914,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": false,
-      "interval_polled_at": "2026-12-05T20:30:00+00:00",
+      "interval_polled_at": "2026-12-05T21:30:00+00:00",
       "last_alert_at": null
     },
     "custom:hsbc": {
@@ -927,11 +927,11 @@
     },
     "custom:microsoft": {
       "alerted": false,
-      "consecutive_failures": 1,
+      "consecutive_failures": 0,
       "empty_runs": 0,
-      "failing_since": "2026-12-05T21:01:03+00:00",
+      "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-05T20:01:00+00:00",
+      "interval_polled_at": "2026-12-05T21:30:00+00:00",
       "last_alert_at": null
     },
     "greenhouse:abnormal-ai": {
@@ -2236,7 +2236,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-05T20:30:00+00:00",
+      "interval_polled_at": "2026-12-05T21:30:00+00:00",
       "last_alert_at": null
     },
     "smartrecruiters:canva": {
@@ -2245,7 +2245,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-05T20:30:00+00:00",
+      "interval_polled_at": "2026-12-05T21:30:00+00:00",
       "last_alert_at": null
     },
     "smartrecruiters:servicenow": {
@@ -2485,7 +2485,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-05T18:31:00+00:00",
+      "interval_polled_at": "2026-12-05T21:30:00+00:00",
       "last_alert_at": null
     },
     "workday:f5": {
@@ -2503,7 +2503,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-05T18:31:00+00:00",
+      "interval_polled_at": "2026-12-05T21:30:00+00:00",
       "last_alert_at": null
     },
     "workday:fidelity-international": {
@@ -2717,7 +2717,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-05T18:31:00+00:00",
+      "interval_polled_at": "2026-12-05T21:30:00+00:00",
       "last_alert_at": null
     },
     "workday:proofpoint": {
