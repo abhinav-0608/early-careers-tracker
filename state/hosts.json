@@ -1,5 +1,9 @@
 {
   "backoff": {
+    "apply.careers.microsoft.com": {
+      "retry_at": "2026-12-05T11:00:56+00:00",
+      "strikes": 1
+    },
     "wd1.myworkdayjobs.com": {
       "retry_at": "2026-12-05T14:01:05+00:00",
       "strikes": 5
@@ -13,8 +17,8 @@
       "strikes": 31
     },
     "wd5.myworkdayjobs.com": {
-      "retry_at": "2026-12-05T10:31:05+00:00",
-      "strikes": 13
+      "retry_at": "2026-12-05T11:00:56+00:00",
+      "strikes": 1
     }
   },
   "robots": {
@@ -104,7 +108,7 @@
     },
     "careers.amd.com": {
       "crawl_delay": 5.0,
-      "fetched_at": "2026-12-04T10:30:00+00:00",
+      "fetched_at": "2026-12-05T10:30:00+00:00",
       "rules": [
         "Allow: /"
       ]
@@ -200,7 +204,7 @@
     },
     "nvidia.wd5.myworkdayjobs.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-02T21:01:00+00:00",
+      "fetched_at": "2026-12-05T10:30:00+00:00",
       "rules": [
         "Allow: /NVIDIAExternalCareerSite/",
         "Disallow: /NVIDIAExternalCareerSiteResearch/",
@@ -245,7 +249,7 @@
     },
     "www.amazon.jobs": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-04T10:30:00+00:00",
+      "fetched_at": "2026-12-05T10:30:00+00:00",
       "rules": [
         "Disallow: /internal",
         "Disallow: /en/internal",
@@ -263,7 +267,7 @@
     },
     "www.google.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-04T10:30:00+00:00",
+      "fetched_at": "2026-12-05T10:30:00+00:00",
       "rules": [
         "Disallow: /search",
         "Allow: /search/about",
