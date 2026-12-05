@@ -305,7 +305,7 @@
     "workday:cme-group": "e574528ec087c1a7",
     "workday:crowdstrike": "e574528ec087c1a7",
     "workday:deutsche-bank": "e574528ec087c1a7",
-    "workday:expedia": "e574528ec087c1a7",
+    "workday:expedia": "10b0cf2721ab4e39",
     "workday:f5": "e574528ec087c1a7",
     "workday:factset": "10b0cf2721ab4e39",
     "workday:fidelity-international": "e574528ec087c1a7",
@@ -332,7 +332,7 @@
     "workday:northern-trust": "e574528ec087c1a7",
     "workday:nvidia": "10b0cf2721ab4e39",
     "workday:paypal": "e574528ec087c1a7",
-    "workday:postman": "e574528ec087c1a7",
+    "workday:postman": "10b0cf2721ab4e39",
     "workday:proofpoint": "e574528ec087c1a7",
     "workday:qualys": "e574528ec087c1a7",
     "workday:rothschild-and-co": "e574528ec087c1a7",
@@ -778,8 +778,7 @@
       "status": "unclear"
     },
     "workday:expedia:R-110545-1": {
-      "status": "unknown",
-      "tries": 1
+      "status": "unclear"
     },
     "workday:intel:JR0287000": {
       "status": "unclear"
