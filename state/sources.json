@@ -4,7 +4,6 @@
     "Greenhouse: failing (HTTP 404)": "2026-12-04T18:30:57+00:00",
     "Microsoft: rate limited (429)": "2026-12-04T23:30:52+00:00",
     "SmartRecruiters: failing (error)": "2026-12-04T17:01:09+00:00",
-    "Workday: blocked (Cloudflare 429)": "2026-12-04T13:01:08+00:00",
     "Workday: blocked by robots.txt": "2026-12-05T08:15:42+00:00"
   },
   "pauses": {
