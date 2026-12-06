@@ -17,8 +17,8 @@
       "strikes": 35
     },
     "wd5.myworkdayjobs.com": {
-      "retry_at": "2026-12-06T09:30:56+00:00",
-      "strikes": 6
+      "retry_at": "2026-12-06T15:31:04+00:00",
+      "strikes": 7
     }
   },
   "robots": {
@@ -137,7 +137,7 @@
     },
     "factset.wd108.myworkdayjobs.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-05T09:30:00+00:00",
+      "fetched_at": "2026-12-06T09:31:00+00:00",
       "rules": [
         "Allow: /FactSetCareers/",
         "Allow: /Mesh/",
@@ -206,7 +206,7 @@
     },
     "postman.wd108.myworkdayjobs.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-05T09:30:00+00:00",
+      "fetched_at": "2026-12-06T09:31:00+00:00",
       "rules": [
         "Allow: /careers/",
         "Disallow: /refreshFacet/"
