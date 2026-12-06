@@ -9,8 +9,8 @@
       "strikes": 14
     },
     "wd3.myworkdayjobs.com": {
-      "retry_at": "2026-12-06T02:15:42+00:00",
-      "strikes": 33
+      "retry_at": "2026-12-06T08:15:42+00:00",
+      "strikes": 34
     },
     "wd5.myworkdayjobs.com": {
       "retry_at": "2026-12-06T03:30:53+00:00",
