@@ -223,7 +223,7 @@
     },
     "salesforce.wd12.myworkdayjobs.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-05T23:01:00+00:00",
+      "fetched_at": "2026-12-06T23:01:00+00:00",
       "rules": [
         "Allow: /External_Career_Site/",
         "Allow: /Futureforce_NewGradRoles/",
