@@ -104,7 +104,7 @@
     },
     "careers.amd.com": {
       "crawl_delay": 5.0,
-      "fetched_at": "2026-12-05T10:30:00+00:00",
+      "fetched_at": "2026-12-06T10:30:00+00:00",
       "rules": [
         "Allow: /"
       ]
@@ -236,7 +236,7 @@
     },
     "www.amazon.jobs": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-05T10:30:00+00:00",
+      "fetched_at": "2026-12-06T10:30:00+00:00",
       "rules": [
         "Disallow: /internal",
         "Disallow: /en/internal",
@@ -254,7 +254,7 @@
     },
     "www.google.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-05T10:30:00+00:00",
+      "fetched_at": "2026-12-06T10:30:00+00:00",
       "rules": [
         "Disallow: /search",
         "Allow: /search/about",
