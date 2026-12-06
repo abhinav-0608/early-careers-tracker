@@ -1,16 +1,16 @@
 {
   "backoff": {
     "apply.careers.microsoft.com": {
-      "retry_at": "2026-12-06T07:00:53+00:00",
-      "strikes": 1
+      "retry_at": "2026-12-06T08:01:03+00:00",
+      "strikes": 2
     },
     "wd1.myworkdayjobs.com": {
       "retry_at": "2026-12-06T08:01:03+00:00",
       "strikes": 8
     },
     "wd103.myworkdayjobs.com": {
-      "retry_at": "2026-12-06T07:01:00+00:00",
-      "strikes": 14
+      "retry_at": "2026-12-06T07:31:03+00:00",
+      "strikes": 1
     },
     "wd3.myworkdayjobs.com": {
       "retry_at": "2026-12-06T08:15:42+00:00",
@@ -146,7 +146,7 @@
     },
     "gresearch.wd103.myworkdayjobs.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-03T11:31:00+00:00",
+      "fetched_at": "2026-12-06T07:01:00+00:00",
       "rules": [
         "Allow: /G-Research/",
         "Allow: /GRPlacements/",
