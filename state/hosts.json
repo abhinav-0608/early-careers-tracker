@@ -1,9 +1,5 @@
 {
   "backoff": {
-    "apply.careers.microsoft.com": {
-      "retry_at": "2026-12-07T03:31:06+00:00",
-      "strikes": 1
-    },
     "wd1.myworkdayjobs.com": {
       "retry_at": "2026-12-07T08:01:02+00:00",
       "strikes": 12
@@ -17,8 +13,8 @@
       "strikes": 4
     },
     "wd5.myworkdayjobs.com": {
-      "retry_at": "2026-12-07T03:30:58+00:00",
-      "strikes": 9
+      "retry_at": "2026-12-07T04:00:55+00:00",
+      "strikes": 1
     }
   },
   "robots": {
@@ -195,7 +191,7 @@
     },
     "nvidia.wd5.myworkdayjobs.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-05T10:30:00+00:00",
+      "fetched_at": "2026-12-07T03:30:00+00:00",
       "rules": [
         "Allow: /NVIDIAExternalCareerSite/",
         "Disallow: /NVIDIAExternalCareerSiteResearch/",
