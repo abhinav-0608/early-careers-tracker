@@ -674,6 +674,10 @@
     "lever:spotify:e7f1ad5a-0cde-4c1b-ba0b-b8fcbde00304": {
       "status": "unclear"
     },
+    "talnet:bank-of-america:15295": {
+      "basis": "spring week; the posting does not say otherwise",
+      "status": "eligible"
+    },
     "talnet:jefferies:1833": {
       "status": "unclear"
     },
@@ -1076,7 +1080,7 @@
     },
     "talnet:bank-of-america:15295": {
       "aliases": [],
-      "closed_at": "2026-12-07",
+      "closed_at": null,
       "company": "bank-of-america",
       "eligibility": "spring week; the posting does not say otherwise",
       "fields": [
@@ -1084,7 +1088,7 @@
       ],
       "fingerprint": "bank-of-america|2027 spring insight global markets london|london",
       "first_seen": "2026-11-20T08:01:07+00:00",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "locations": [
         "London"
       ],
@@ -1094,7 +1098,7 @@
       "region": "uk",
       "role_type": "spring_week",
       "source": "talnet",
-      "status": "closed",
+      "status": "open",
       "title": "2027 Spring Insight – Global Markets – London",
       "url": "https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/1/opp/15295-2027-Spring-Insight-Global-Markets-London/en-GB"
     },
