@@ -9,8 +9,8 @@
       "strikes": 9
     },
     "wd3.myworkdayjobs.com": {
-      "retry_at": "2026-12-07T21:45:44+00:00",
-      "strikes": 7
+      "retry_at": "2026-12-07T22:15:41+00:00",
+      "strikes": 1
     },
     "wd5.myworkdayjobs.com": {
       "retry_at": "2026-12-08T01:01:03+00:00",
@@ -230,6 +230,16 @@
         "Allow: /Datorama/",
         "Allow: /Heroku/",
         "Allow: /Slack/",
+        "Disallow: /refreshFacet/"
+      ]
+    },
+    "sec.wd3.myworkdayjobs.com": {
+      "crawl_delay": null,
+      "fetched_at": "2026-12-07T21:45:00+00:00",
+      "rules": [
+        "Allow: /Samsung_Careers/",
+        "Allow: /Samsung_Jobs/",
+        "Allow: /Samsung_Suggestion/",
         "Disallow: /refreshFacet/"
       ]
     },
