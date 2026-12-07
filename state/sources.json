@@ -2267,9 +2267,9 @@
     },
     "talnet:jefferies": {
       "alerted": false,
-      "consecutive_failures": 1,
+      "consecutive_failures": 0,
       "empty_runs": 0,
-      "failing_since": "2026-12-07T01:01:04+00:00",
+      "failing_since": null,
       "has_returned_jobs": true,
       "last_alert_at": null
     },
