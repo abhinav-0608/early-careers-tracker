@@ -1,8 +1,12 @@
 {
   "backoff": {
+    "apply.careers.microsoft.com": {
+      "retry_at": "2026-12-07T14:31:08+00:00",
+      "strikes": 1
+    },
     "wd1.myworkdayjobs.com": {
-      "retry_at": "2026-12-07T14:01:03+00:00",
-      "strikes": 13
+      "retry_at": "2026-12-07T14:31:08+00:00",
+      "strikes": 1
     },
     "wd103.myworkdayjobs.com": {
       "retry_at": "2026-12-07T18:31:03+00:00",
@@ -151,7 +155,7 @@
     },
     "intel.wd1.myworkdayjobs.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-05T00:30:00+00:00",
+      "fetched_at": "2026-12-07T14:01:00+00:00",
       "rules": [
         "Allow: /External/",
         "Disallow: /refreshFacet/"
