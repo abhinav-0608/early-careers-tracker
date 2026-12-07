@@ -4,6 +4,10 @@
       "retry_at": "2026-12-07T13:01:11+00:00",
       "strikes": 4
     },
+    "boards-api.greenhouse.io": {
+      "retry_at": "2026-12-07T12:45:56+00:00",
+      "strikes": 1
+    },
     "wd1.myworkdayjobs.com": {
       "retry_at": "2026-12-07T14:01:03+00:00",
       "strikes": 13
@@ -96,6 +100,13 @@
         "Disallow: /*/agent/",
         "Disallow: /*/ats/",
         "Disallow: /*/channel/"
+      ]
+    },
+    "boards-api.greenhouse.io": {
+      "crawl_delay": null,
+      "fetched_at": "2026-12-07T12:15:00+00:00",
+      "rules": [
+        "Disallow: /embed/"
       ]
     },
     "capitalone.wd12.myworkdayjobs.com": {
