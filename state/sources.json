@@ -2,7 +2,6 @@
   "alert_groups": {
     "Ashby: failing (HTTP 404)": "2026-12-07T00:45:40+00:00",
     "Greenhouse: failing (HTTP 404)": "2026-12-06T18:31:06+00:00",
-    "Microsoft: rate limited (429)": "2026-12-06T08:01:05+00:00",
     "SmartRecruiters: failing (error)": "2026-12-06T17:15:51+00:00",
     "Workday: blocked (Cloudflare 429)": "2026-12-06T14:01:05+00:00",
     "Workday: failing (error)": "2026-12-06T20:15:48+00:00"
