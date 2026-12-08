@@ -455,6 +455,14 @@
       "status": "ineligible",
       "why": "…or students enrolled in their penultimate/final year of education in an accredited full-ti…"
     },
+    "custom:hsbc:1a4a623890fc4f26": {
+      "basis": "(private)",
+      "status": "eligible"
+    },
+    "custom:hsbc:3731fb09f8df59c1": {
+      "basis": "(private)",
+      "status": "eligible"
+    },
     "custom:jpmorgan-chase:210775780": {
       "status": "unclear"
     },
@@ -791,7 +799,7 @@
   "jobs": {
     "custom:hsbc:1a4a623890fc4f26": {
       "aliases": [],
-      "closed_at": "2026-12-02",
+      "closed_at": null,
       "company": "hsbc",
       "eligibility": "(private)",
       "fields": [
@@ -799,7 +807,7 @@
       ],
       "fingerprint": "hsbc|sha256-20f5b0a2d8ee319e751c8b45e7d7b37a",
       "first_seen": "2026-11-16T23:13:40+00:00",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-08",
       "locations": [],
       "missing_runs": 0,
       "notified": true,
@@ -807,13 +815,13 @@
       "region": "uk",
       "role_type": "insight",
       "source": "custom",
-      "status": "closed",
+      "status": "open",
       "title": "",
       "url": ""
     },
     "custom:hsbc:3731fb09f8df59c1": {
       "aliases": [],
-      "closed_at": "2026-12-02",
+      "closed_at": null,
       "company": "hsbc",
       "eligibility": "(private)",
       "fields": [
@@ -821,7 +829,7 @@
       ],
       "fingerprint": "hsbc|sha256-0b22bf471473739b28e435777dc36c44",
       "first_seen": "2026-11-16T23:13:40+00:00",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-08",
       "locations": [],
       "missing_runs": 0,
       "notified": true,
@@ -829,7 +837,7 @@
       "region": "uk",
       "role_type": "insight",
       "source": "custom",
-      "status": "closed",
+      "status": "open",
       "title": "",
       "url": ""
     },
