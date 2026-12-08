@@ -17,8 +17,8 @@
       "strikes": 6
     },
     "wd5.myworkdayjobs.com": {
-      "retry_at": "2026-12-08T15:31:07+00:00",
-      "strikes": 3
+      "retry_at": "2026-12-08T16:00:59+00:00",
+      "strikes": 1
     }
   },
   "robots": {
@@ -128,7 +128,7 @@
     },
     "expedia.wd108.myworkdayjobs.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-07T15:30:00+00:00",
+      "fetched_at": "2026-12-08T15:30:00+00:00",
       "rules": [
         "Allow: /search/",
         "Disallow: /private/",
@@ -137,7 +137,7 @@
     },
     "factset.wd108.myworkdayjobs.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-07T12:31:00+00:00",
+      "fetched_at": "2026-12-08T15:30:00+00:00",
       "rules": [
         "Allow: /FactSetCareers/",
         "Allow: /Mesh/",
@@ -206,7 +206,7 @@
     },
     "postman.wd108.myworkdayjobs.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-07T12:31:00+00:00",
+      "fetched_at": "2026-12-08T15:30:00+00:00",
       "rules": [
         "Allow: /careers/",
         "Disallow: /refreshFacet/"
