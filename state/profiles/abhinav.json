@@ -366,8 +366,16 @@
       "status": "ineligible",
       "why": "…A university student in their penultimate year (can be undergraduates, masters or PhD stud…"
     },
+    "ashby:mistral-ai:36f5f453-92c1-4f55-ac2a-bcfad5ffe2d2": {
+      "status": "ineligible",
+      "why": "- Currently completing the final year of a Master's degree or in the late stages of a PhD…"
+    },
     "ashby:mistral-ai:de46ba8b-00cb-4618-83df-66e15a78434e": {
       "status": "unclear"
+    },
+    "ashby:mistral-ai:f2443351-6105-44fb-8024-f31b9ba60d0b": {
+      "status": "ineligible",
+      "why": "- Currently completing the final year of a Master's degree or in the late stages of a PhD…"
     },
     "ashby:mistral-ai:f7245b49-92a0-4111-bba1-343183de7d97": {
       "status": "unclear"
