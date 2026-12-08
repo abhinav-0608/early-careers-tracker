@@ -3,7 +3,7 @@
     "Ashby: failing (HTTP 404)": "2026-12-08T00:45:40+00:00",
     "Greenhouse: failing (HTTP 404)": "2026-12-07T18:45:41+00:00",
     "Microsoft: rate limited (429)": "2026-12-08T10:30:58+00:00",
-    "SmartRecruiters: failing (error)": "2026-12-07T17:30:57+00:00",
+    "SmartRecruiters: failing (error)": "2026-12-08T17:31:08+00:00",
     "Workday: blocked (Cloudflare 429)": "2026-12-08T15:30:59+00:00"
   },
   "pauses": {
@@ -2254,7 +2254,7 @@
       "failing_since": "2026-12-03T16:30:57+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-12-03T15:31:00+00:00",
-      "last_alert_at": "2026-12-07T17:30:57+00:00"
+      "last_alert_at": "2026-12-08T17:31:08+00:00"
     },
     "talnet:bank-of-america": {
       "alerted": false,
