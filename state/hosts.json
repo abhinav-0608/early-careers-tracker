@@ -22,14 +22,6 @@
     }
   },
   "robots": {
-    "adobe.wd5.myworkdayjobs.com": {
-      "crawl_delay": null,
-      "fetched_at": "2026-12-02T13:01:00+00:00",
-      "rules": [
-        "Allow: /external_experienced/",
-        "Disallow: /refreshFacet/"
-      ]
-    },
     "api.lever.co": {
       "crawl_delay": 1.0,
       "fetched_at": "2026-12-09T12:01:00+00:00",
