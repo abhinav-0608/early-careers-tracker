@@ -13,8 +13,8 @@
       "strikes": 17
     },
     "wd3.myworkdayjobs.com": {
-      "retry_at": "2026-12-09T18:45:46+00:00",
-      "strikes": 7
+      "retry_at": "2026-12-09T19:15:48+00:00",
+      "strikes": 1
     },
     "wd5.myworkdayjobs.com": {
       "retry_at": "2026-12-09T23:30:56+00:00",
@@ -223,7 +223,7 @@
     },
     "sec.wd3.myworkdayjobs.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-07T21:45:00+00:00",
+      "fetched_at": "2026-12-09T18:45:00+00:00",
       "rules": [
         "Allow: /Samsung_Careers/",
         "Allow: /Samsung_Jobs/",
