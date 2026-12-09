@@ -3,6 +3,7 @@
     "Ashby: failing (HTTP 404)": "2026-12-09T01:01:01+00:00",
     "Greenhouse: failing (HTTP 404)": "2026-12-08T18:45:42+00:00",
     "Lever: returning no jobs": "2026-12-09T06:01:06+00:00",
+    "Microsoft: rate limited (429)": "2026-12-09T16:31:04+00:00",
     "SmartRecruiters: failing (error)": "2026-12-08T17:31:08+00:00",
     "Workday: blocked (Cloudflare 429)": "2026-12-09T16:01:23+00:00"
   },
@@ -931,7 +932,7 @@
       "failing_since": "2026-12-09T03:01:07+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-12-09T02:01:00+00:00",
-      "last_alert_at": null
+      "last_alert_at": "2026-12-09T16:31:04+00:00"
     },
     "greenhouse:abnormal-ai": {
       "alerted": true,
