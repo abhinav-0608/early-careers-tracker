@@ -2194,7 +2194,7 @@
       "consecutive_failures": 0,
       "empty_runs": 0,
       "failing_since": null,
-      "has_returned_jobs": false,
+      "has_returned_jobs": true,
       "last_alert_at": null
     },
     "lever:sysdig": {
