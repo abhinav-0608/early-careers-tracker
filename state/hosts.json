@@ -1,9 +1,5 @@
 {
   "backoff": {
-    "apply.careers.hsbc.com": {
-      "retry_at": "2026-12-09T07:15:48+00:00",
-      "strikes": 1
-    },
     "apply.careers.microsoft.com": {
       "retry_at": "2026-12-09T10:30:59+00:00",
       "strikes": 4

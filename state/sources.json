@@ -919,9 +919,9 @@
     },
     "custom:hsbc": {
       "alerted": false,
-      "consecutive_failures": 1,
+      "consecutive_failures": 0,
       "empty_runs": 0,
-      "failing_since": "2026-12-09T06:45:48+00:00",
+      "failing_since": null,
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -2193,7 +2193,7 @@
     "lever:spotify": {
       "alerted": true,
       "consecutive_failures": 3,
-      "empty_runs": 6,
+      "empty_runs": 7,
       "failing_since": "2026-12-09T05:45:45+00:00",
       "has_returned_jobs": true,
       "last_alert_at": "2026-12-09T06:01:06+00:00"
