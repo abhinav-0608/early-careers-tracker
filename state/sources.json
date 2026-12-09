@@ -943,9 +943,9 @@
     },
     "greenhouse:addepar": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -975,9 +975,9 @@
     },
     "greenhouse:airtable": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -991,17 +991,17 @@
     },
     "greenhouse:algolia": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
     "greenhouse:anduril": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1039,17 +1039,17 @@
     },
     "greenhouse:bishop-fox": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
     "greenhouse:bitwarden": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1063,9 +1063,9 @@
     },
     "greenhouse:blockchain-com": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1087,9 +1087,9 @@
     },
     "greenhouse:bugcrowd": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1103,41 +1103,41 @@
     },
     "greenhouse:carta": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
     "greenhouse:cato-networks": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
     "greenhouse:censys": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
     "greenhouse:chainguard": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
     "greenhouse:checkr": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1159,9 +1159,9 @@
     },
     "greenhouse:clear-street": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1175,9 +1175,9 @@
     },
     "greenhouse:cockroach-labs": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1191,17 +1191,17 @@
     },
     "greenhouse:complyadvantage": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
     "greenhouse:copper": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1255,9 +1255,9 @@
     },
     "greenhouse:dragos": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1319,25 +1319,25 @@
     },
     "greenhouse:expel": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
     "greenhouse:faire": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
     "greenhouse:figma": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1351,9 +1351,9 @@
     },
     "greenhouse:fireblocks": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1367,17 +1367,17 @@
     },
     "greenhouse:fivetran": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
     "greenhouse:flexport": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1399,9 +1399,9 @@
     },
     "greenhouse:gitlab": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1423,17 +1423,17 @@
     },
     "greenhouse:gong": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
     "greenhouse:grafana-labs": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1447,9 +1447,9 @@
     },
     "greenhouse:groww": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1463,9 +1463,9 @@
     },
     "greenhouse:gusto": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1503,9 +1503,9 @@
     },
     "greenhouse:huntress": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1527,17 +1527,17 @@
     },
     "greenhouse:intercom": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
     "greenhouse:island": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1567,17 +1567,17 @@
     },
     "greenhouse:knowbe4": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
     "greenhouse:lattice": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1623,9 +1623,9 @@
     },
     "greenhouse:mixpanel": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1655,9 +1655,9 @@
     },
     "greenhouse:netskope": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1679,9 +1679,9 @@
     },
     "greenhouse:okta": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1695,17 +1695,17 @@
     },
     "greenhouse:orca-security": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
     "greenhouse:pagerduty": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1727,9 +1727,9 @@
     },
     "greenhouse:ping-identity": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1767,9 +1767,9 @@
     },
     "greenhouse:proton": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1799,17 +1799,17 @@
     },
     "greenhouse:razorpay": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
     "greenhouse:recorded-future": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1823,9 +1823,9 @@
     },
     "greenhouse:ripple": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1847,9 +1847,9 @@
     },
     "greenhouse:rubrik": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1863,9 +1863,9 @@
     },
     "greenhouse:samsara": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1887,9 +1887,9 @@
     },
     "greenhouse:sentinelone": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1911,9 +1911,9 @@
     },
     "greenhouse:sourcegraph": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1967,25 +1967,25 @@
     },
     "greenhouse:tailscale": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
     "greenhouse:tanium": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
     "greenhouse:tenable": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1999,9 +1999,9 @@
     },
     "greenhouse:tines": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -2047,17 +2047,17 @@
     },
     "greenhouse:vercel": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
     "greenhouse:verkada": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -2087,9 +2087,9 @@
     },
     "greenhouse:wiz": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -2119,17 +2119,17 @@
     },
     "greenhouse:zipline": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
     "greenhouse:zscaler": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-09T05:15:48+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
