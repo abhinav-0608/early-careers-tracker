@@ -2190,11 +2190,11 @@
       "last_alert_at": null
     },
     "lever:spotify": {
-      "alerted": true,
-      "consecutive_failures": 3,
-      "empty_runs": 7,
-      "failing_since": "2026-12-09T11:45:43+00:00",
-      "has_returned_jobs": true,
+      "alerted": false,
+      "consecutive_failures": 0,
+      "empty_runs": 0,
+      "failing_since": null,
+      "has_returned_jobs": false,
       "last_alert_at": null
     },
     "lever:sysdig": {
