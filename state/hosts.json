@@ -1,9 +1,5 @@
 {
   "backoff": {
-    "apply.careers.microsoft.com": {
-      "retry_at": "2026-12-10T23:01:10+00:00",
-      "strikes": 3
-    },
     "wd1.myworkdayjobs.com": {
       "retry_at": "2026-12-10T23:31:00+00:00",
       "strikes": 2
@@ -207,7 +203,7 @@
     },
     "salesforce.wd12.myworkdayjobs.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-09T23:01:00+00:00",
+      "fetched_at": "2026-12-10T23:01:00+00:00",
       "rules": [
         "Allow: /External_Career_Site/",
         "Allow: /Futureforce_NewGradRoles/",
