@@ -478,6 +478,10 @@
       "basis": "(private)",
       "status": "eligible"
     },
+    "custom:hsbc:6aba43631c054dce": {
+      "basis": "(private)",
+      "status": "eligible"
+    },
     "custom:jpmorgan-chase:210775780": {
       "status": "unclear"
     },
@@ -844,13 +848,13 @@
     },
     "custom:hsbc:6aba43631c054dce": {
       "aliases": [],
-      "closed_at": "2026-12-06",
+      "closed_at": null,
       "company": "hsbc",
-      "eligibility": "description: (private)",
+      "eligibility": "(private)",
       "fields": [],
       "fingerprint": "hsbc|sha256-a5593b3b6c7d05f25cfaaee246d4c570",
       "first_seen": "2026-11-16T23:13:40+00:00",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-11",
       "locations": [],
       "missing_runs": 0,
       "notified": true,
@@ -858,7 +862,7 @@
       "region": "uk",
       "role_type": "insight",
       "source": "custom",
-      "status": "closed",
+      "status": "open",
       "title": "",
       "url": ""
     },
