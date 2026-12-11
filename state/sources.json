@@ -2252,7 +2252,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-11T08:01:00+00:00",
+      "interval_polled_at": "2026-12-11T09:01:00+00:00",
       "last_alert_at": null
     },
     "talnet:bank-of-america": {
@@ -2293,7 +2293,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-11T08:01:00+00:00",
+      "interval_polled_at": "2026-12-11T09:01:00+00:00",
       "last_alert_at": null
     },
     "workable:hugging-face": {
@@ -2302,7 +2302,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-11T08:01:00+00:00",
+      "interval_polled_at": "2026-12-11T09:01:00+00:00",
       "last_alert_at": null
     },
     "workable:portswigger": {
@@ -2311,7 +2311,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-11T08:01:00+00:00",
+      "interval_polled_at": "2026-12-11T09:01:00+00:00",
       "last_alert_at": null
     },
     "workable:starling-bank": {
@@ -2320,7 +2320,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-11T08:01:00+00:00",
+      "interval_polled_at": "2026-12-11T09:01:00+00:00",
       "last_alert_at": null
     },
     "workable:trail-of-bits": {
@@ -2329,7 +2329,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-11T08:01:00+00:00",
+      "interval_polled_at": "2026-12-11T09:01:00+00:00",
       "last_alert_at": null
     },
     "workable:trexquant": {
@@ -2338,7 +2338,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-11T08:01:00+00:00",
+      "interval_polled_at": "2026-12-11T09:01:00+00:00",
       "last_alert_at": null
     },
     "workday:abrdn": {
@@ -2573,13 +2573,13 @@
       "last_alert_at": "2026-12-04T13:01:08+00:00"
     },
     "workday:intel": {
-      "alerted": true,
-      "consecutive_failures": 3,
+      "alerted": false,
+      "consecutive_failures": 0,
       "empty_runs": 0,
-      "failing_since": "2026-12-05T00:30:51+00:00",
+      "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-04T21:01:00+00:00",
-      "last_alert_at": "2026-12-09T16:01:23+00:00"
+      "interval_polled_at": "2026-12-11T09:01:00+00:00",
+      "last_alert_at": null
     },
     "workday:invesco": {
       "alerted": true,
