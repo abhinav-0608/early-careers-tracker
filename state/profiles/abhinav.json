@@ -478,10 +478,6 @@
       "basis": "(private)",
       "status": "eligible"
     },
-    "custom:hsbc:6aba43631c054dce": {
-      "basis": "(private)",
-      "status": "eligible"
-    },
     "custom:jpmorgan-chase:210775780": {
       "status": "unclear"
     },
@@ -856,7 +852,7 @@
       "first_seen": "2026-11-16T23:13:40+00:00",
       "last_seen": "2026-12-11",
       "locations": [],
-      "missing_runs": 0,
+      "missing_runs": 1,
       "notified": true,
       "posted_at": null,
       "region": "uk",
