@@ -31,7 +31,7 @@
     },
     "apple.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-10T08:45:00+00:00",
+      "fetched_at": "2026-12-11T08:45:00+00:00",
       "rules": [
         "Disallow: /*shop/browse/overlay/*",
         "Disallow: /*shop/iphone/payments/overlay/*",
@@ -156,7 +156,7 @@
     },
     "jobs.apple.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-10T08:45:00+00:00",
+      "fetched_at": "2026-12-11T08:45:00+00:00",
       "rules": []
     },
     "morganstanley.tal.net": {
