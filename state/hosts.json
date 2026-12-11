@@ -1,12 +1,12 @@
 {
   "backoff": {
     "apply.careers.microsoft.com": {
-      "retry_at": "2026-12-11T01:31:03+00:00",
-      "strikes": 1
+      "retry_at": "2026-12-11T02:31:06+00:00",
+      "strikes": 2
     },
     "wd1.myworkdayjobs.com": {
-      "retry_at": "2026-12-11T01:30:56+00:00",
-      "strikes": 3
+      "retry_at": "2026-12-11T05:31:06+00:00",
+      "strikes": 4
     },
     "wd103.myworkdayjobs.com": {
       "retry_at": "2026-12-11T06:31:10+00:00",
@@ -228,16 +228,6 @@
         "Allow: /Samsung_Careers/",
         "Allow: /Samsung_Jobs/",
         "Allow: /Samsung_Suggestion/",
-        "Disallow: /refreshFacet/"
-      ]
-    },
-    "sonyglobal.wd1.myworkdayjobs.com": {
-      "crawl_delay": null,
-      "fetched_at": "2026-12-04T01:31:00+00:00",
-      "rules": [
-        "Allow: /SonyGlobalCareers/",
-        "Allow: /SonyJapanCareers/",
-        "Allow: /Sony_Europe_Careers/",
         "Disallow: /refreshFacet/"
       ]
     },
