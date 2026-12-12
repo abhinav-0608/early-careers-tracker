@@ -790,6 +790,10 @@
     "workday:salesforce:JR366655-3": {
       "status": "unclear"
     },
+    "workday:salesforce:JR369932": {
+      "status": "ineligible",
+      "why": "You should be a final-year student in Computer Science, Data Science, or AI - or demonstra…"
+    },
     "workday:sony:JR-119784": {
       "status": "unknown",
       "tries": 1
