@@ -2573,12 +2573,12 @@
       "last_alert_at": "2026-12-04T13:01:08+00:00"
     },
     "workday:intel": {
-      "alerted": true,
-      "consecutive_failures": 3,
+      "alerted": false,
+      "consecutive_failures": 0,
       "empty_runs": 0,
-      "failing_since": "2026-12-11T12:31:02+00:00",
+      "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-11T09:01:00+00:00",
+      "interval_polled_at": "2026-12-12T16:30:00+00:00",
       "last_alert_at": null
     },
     "workday:invesco": {
