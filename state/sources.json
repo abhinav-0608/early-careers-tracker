@@ -2,8 +2,7 @@
   "alert_groups": {
     "Ashby: failing (HTTP 404)": "2026-12-12T01:15:51+00:00",
     "Greenhouse: failing (HTTP 404)": "2026-12-11T19:15:41+00:00",
-    "Microsoft: rate limited (429)": "2026-12-12T02:01:05+00:00",
-    "Workday: blocked (Cloudflare 429)": "2026-12-11T17:31:08+00:00"
+    "Microsoft: rate limited (429)": "2026-12-12T02:01:05+00:00"
   },
   "pauses": {
     "workday": {
@@ -876,7 +875,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-12T16:45:00+00:00",
+      "interval_polled_at": "2026-12-12T17:45:00+00:00",
       "last_alert_at": null
     },
     "custom:amd": {
@@ -885,7 +884,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-12T16:45:00+00:00",
+      "interval_polled_at": "2026-12-12T17:45:00+00:00",
       "last_alert_at": null
     },
     "custom:apple": {
@@ -894,7 +893,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-12T16:45:00+00:00",
+      "interval_polled_at": "2026-12-12T17:45:00+00:00",
       "last_alert_at": null
     },
     "custom:google": {
@@ -903,7 +902,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-12T16:45:00+00:00",
+      "interval_polled_at": "2026-12-12T17:45:00+00:00",
       "last_alert_at": null
     },
     "custom:google-deepmind": {
@@ -912,7 +911,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": false,
-      "interval_polled_at": "2026-12-12T16:45:00+00:00",
+      "interval_polled_at": "2026-12-12T17:45:00+00:00",
       "last_alert_at": null
     },
     "custom:hsbc": {
@@ -2234,7 +2233,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-12T16:45:00+00:00",
+      "interval_polled_at": "2026-12-12T17:45:00+00:00",
       "last_alert_at": null
     },
     "smartrecruiters:canva": {
@@ -2243,7 +2242,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-12T16:45:00+00:00",
+      "interval_polled_at": "2026-12-12T17:45:00+00:00",
       "last_alert_at": null
     },
     "smartrecruiters:servicenow": {
