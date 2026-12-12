@@ -1,6 +1,6 @@
 {
   "alert_groups": {
-    "Ashby: failing (HTTP 404)": "2026-12-11T01:15:40+00:00",
+    "Ashby: failing (HTTP 404)": "2026-12-12T01:15:51+00:00",
     "Greenhouse: failing (HTTP 404)": "2026-12-11T19:15:41+00:00",
     "Workday: blocked (Cloudflare 429)": "2026-12-11T17:31:08+00:00"
   },
@@ -187,7 +187,7 @@
       "empty_runs": 0,
       "failing_since": "2026-11-30T23:45:43+00:00",
       "has_returned_jobs": true,
-      "last_alert_at": "2026-12-11T01:15:40+00:00"
+      "last_alert_at": "2026-12-12T01:15:51+00:00"
     },
     "ashby:decagon": {
       "alerted": false,
@@ -403,7 +403,7 @@
       "empty_runs": 0,
       "failing_since": "2026-12-09T08:45:49+00:00",
       "has_returned_jobs": true,
-      "last_alert_at": "2026-12-11T01:15:40+00:00"
+      "last_alert_at": "2026-12-12T01:15:51+00:00"
     },
     "ashby:linear": {
       "alerted": false,
