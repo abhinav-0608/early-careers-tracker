@@ -924,7 +924,7 @@
     },
     "custom:microsoft": {
       "alerted": false,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "empty_runs": 0,
       "failing_since": "2026-12-13T03:01:06+00:00",
       "has_returned_jobs": true,
@@ -2482,7 +2482,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-13T00:30:00+00:00",
+      "interval_polled_at": "2026-12-13T03:30:00+00:00",
       "last_alert_at": null
     },
     "workday:f5": {
@@ -2500,7 +2500,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-13T00:30:00+00:00",
+      "interval_polled_at": "2026-12-13T03:30:00+00:00",
       "last_alert_at": null
     },
     "workday:fidelity-international": {
@@ -2572,12 +2572,12 @@
       "last_alert_at": "2026-12-04T13:01:08+00:00"
     },
     "workday:intel": {
-      "alerted": true,
-      "consecutive_failures": 3,
+      "alerted": false,
+      "consecutive_failures": 0,
       "empty_runs": 0,
-      "failing_since": "2026-12-12T20:01:02+00:00",
+      "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-12T16:30:00+00:00",
+      "interval_polled_at": "2026-12-13T03:30:00+00:00",
       "last_alert_at": null
     },
     "workday:invesco": {
@@ -2714,7 +2714,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-13T00:30:00+00:00",
+      "interval_polled_at": "2026-12-13T03:30:00+00:00",
       "last_alert_at": null
     },
     "workday:proofpoint": {
