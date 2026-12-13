@@ -5,8 +5,8 @@
       "strikes": 4
     },
     "wd1.myworkdayjobs.com": {
-      "retry_at": "2026-12-13T07:01:03+00:00",
-      "strikes": 3
+      "retry_at": "2026-12-13T11:01:04+00:00",
+      "strikes": 4
     },
     "wd103.myworkdayjobs.com": {
       "retry_at": "2026-12-13T12:30:54+00:00",
@@ -17,8 +17,8 @@
       "strikes": 17
     },
     "wd5.myworkdayjobs.com": {
-      "retry_at": "2026-12-13T07:01:04+00:00",
-      "strikes": 6
+      "retry_at": "2026-12-13T13:01:04+00:00",
+      "strikes": 7
     }
   },
   "robots": {
@@ -125,15 +125,6 @@
       "rules": [
         "Allow: /FactSetCareers/",
         "Allow: /Mesh/",
-        "Disallow: /refreshFacet/"
-      ]
-    },
-    "gresearch.wd103.myworkdayjobs.com": {
-      "crawl_delay": null,
-      "fetched_at": "2026-12-06T07:01:00+00:00",
-      "rules": [
-        "Allow: /G-Research/",
-        "Allow: /GRPlacements/",
         "Disallow: /refreshFacet/"
       ]
     },
