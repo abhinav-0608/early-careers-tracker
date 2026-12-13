@@ -792,11 +792,11 @@
     },
     "workday:sony:JR-119784": {
       "status": "unknown",
-      "tries": 1
+      "tries": 2
     },
     "workday:sony:JR-119975": {
       "status": "unknown",
-      "tries": 1
+      "tries": 2
     }
   },
   "eligibility_rules": "9bc7b15a981f5c27",
