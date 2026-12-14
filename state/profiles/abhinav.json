@@ -1263,7 +1263,7 @@
     },
     "workday:salesforce:JR337715": {
       "aliases": [],
-      "closed_at": null,
+      "closed_at": "2026-12-14",
       "company": "salesforce",
       "eligibility": "description: \"…ility Criteria: ● Enrolled in sophomore year or higher at a college/university or any year…\"",
       "fields": [
@@ -1275,13 +1275,13 @@
       "locations": [
         "2 Locations"
       ],
-      "missing_runs": 1,
+      "missing_runs": 0,
       "notified": true,
       "posted_at": null,
       "region": "unclear",
       "role_type": "summer_internship",
       "source": "workday",
-      "status": "open",
+      "status": "closed",
       "title": "Summer 2027 Intern - Software Engineer",
       "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715"
     }
