@@ -2,7 +2,6 @@
   "alert_groups": {
     "Ashby: failing (HTTP 404)": "2026-12-14T01:45:45+00:00",
     "Greenhouse: failing (HTTP 404)": "2026-12-13T19:30:57+00:00",
-    "Microsoft: rate limited (429)": "2026-12-13T04:30:56+00:00",
     "Workday: blocked (Cloudflare 429)": "2026-12-13T18:31:09+00:00"
   },
   "pauses": {
