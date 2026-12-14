@@ -775,11 +775,6 @@
     "workday:nvidia:JR2030226": {
       "status": "unclear"
     },
-    "workday:salesforce:JR337715": {
-      "basis": "description: \"…ility Criteria: ● Enrolled in sophomore year or higher at a college/university or any year…\"",
-      "note": "",
-      "status": "eligible"
-    },
     "workday:salesforce:JR340771": {
       "status": "unclear"
     },
@@ -1280,7 +1275,7 @@
       "locations": [
         "2 Locations"
       ],
-      "missing_runs": 0,
+      "missing_runs": 1,
       "notified": true,
       "posted_at": null,
       "region": "unclear",
