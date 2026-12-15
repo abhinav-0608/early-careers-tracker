@@ -1,9 +1,5 @@
 {
   "backoff": {
-    "apply.careers.microsoft.com": {
-      "retry_at": "2026-12-15T15:30:58+00:00",
-      "strikes": 7
-    },
     "wd1.myworkdayjobs.com": {
       "retry_at": "2026-12-15T18:01:15+00:00",
       "strikes": 5
@@ -58,7 +54,7 @@
     },
     "apply.careers.microsoft.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-14T10:31:00+00:00",
+      "fetched_at": "2026-12-15T15:31:00+00:00",
       "rules": [
         "Disallow: /",
         "Allow: /$",
@@ -112,7 +108,7 @@
     },
     "expedia.wd108.myworkdayjobs.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-14T15:31:00+00:00",
+      "fetched_at": "2026-12-15T15:31:00+00:00",
       "rules": [
         "Allow: /search/",
         "Disallow: /private/",
@@ -121,7 +117,7 @@
     },
     "factset.wd108.myworkdayjobs.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-14T15:31:00+00:00",
+      "fetched_at": "2026-12-15T15:31:00+00:00",
       "rules": [
         "Allow: /FactSetCareers/",
         "Allow: /Mesh/",
@@ -190,7 +186,7 @@
     },
     "postman.wd108.myworkdayjobs.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-14T15:31:00+00:00",
+      "fetched_at": "2026-12-15T15:31:00+00:00",
       "rules": [
         "Allow: /careers/",
         "Disallow: /refreshFacet/"
