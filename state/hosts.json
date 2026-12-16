@@ -40,22 +40,6 @@
         "Allow: /ac/globalnav/2.0/*/images/ac-globalnav/globalnav/search/*"
       ]
     },
-    "apply.careers.hsbc.com": {
-      "crawl_delay": null,
-      "fetched_at": "2026-12-15T23:15:00+00:00",
-      "rules": [
-        "Disallow: /applybutton/",
-        "Disallow: /talentcommunity/",
-        "Disallow: /mobile/talentcommunity/",
-        "Disallow: /emailsubscribe/",
-        "Disallow: /email/image/",
-        "Disallow: /services/",
-        "Disallow: /preapply/",
-        "Disallow: /error",
-        "Disallow: /unsubscribe/",
-        "Disallow: /reset/"
-      ]
-    },
     "apply.careers.microsoft.com": {
       "crawl_delay": null,
       "fetched_at": "2026-12-15T15:31:00+00:00",
