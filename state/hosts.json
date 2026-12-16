@@ -9,8 +9,8 @@
       "strikes": 8
     },
     "wd103.myworkdayjobs.com": {
-      "retry_at": "2026-12-16T10:45:52+00:00",
-      "strikes": 4
+      "retry_at": "2026-12-16T16:45:58+00:00",
+      "strikes": 5
     },
     "wd3.myworkdayjobs.com": {
       "retry_at": "2026-12-16T14:15:47+00:00",
@@ -100,7 +100,7 @@
     },
     "careers.amd.com": {
       "crawl_delay": 5.0,
-      "fetched_at": "2026-12-15T10:45:00+00:00",
+      "fetched_at": "2026-12-16T10:45:00+00:00",
       "rules": [
         "Allow: /"
       ]
@@ -234,7 +234,7 @@
     },
     "www.amazon.jobs": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-15T10:45:00+00:00",
+      "fetched_at": "2026-12-16T10:45:00+00:00",
       "rules": [
         "Disallow: /internal",
         "Disallow: /en/internal",
@@ -252,7 +252,7 @@
     },
     "www.google.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-15T10:45:00+00:00",
+      "fetched_at": "2026-12-16T10:45:00+00:00",
       "rules": [
         "Disallow: /search",
         "Allow: /search/about",
