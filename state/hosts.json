@@ -154,6 +154,11 @@
         "Disallow: /*/channel/"
       ]
     },
+    "jobs.apple.com": {
+      "crawl_delay": null,
+      "fetched_at": "2026-12-16T04:01:00+00:00",
+      "rules": []
+    },
     "morganstanley.tal.net": {
       "crawl_delay": 10.0,
       "fetched_at": "2026-12-15T04:45:00+00:00",
