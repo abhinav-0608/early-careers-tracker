@@ -9,8 +9,8 @@
       "strikes": 7
     },
     "wd103.myworkdayjobs.com": {
-      "retry_at": "2026-12-16T03:45:42+00:00",
-      "strikes": 1
+      "retry_at": "2026-12-16T04:45:46+00:00",
+      "strikes": 2
     },
     "wd3.myworkdayjobs.com": {
       "retry_at": "2026-12-16T08:15:45+00:00",
@@ -153,11 +153,6 @@
         "Disallow: /*/ats/",
         "Disallow: /*/channel/"
       ]
-    },
-    "jobs.apple.com": {
-      "crawl_delay": null,
-      "fetched_at": "2026-12-15T08:45:00+00:00",
-      "rules": []
     },
     "morganstanley.tal.net": {
       "crawl_delay": 10.0,
