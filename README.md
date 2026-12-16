@@ -40,6 +40,14 @@ and its trade-offs are written up in [DESIGN.md](DESIGN.md).
 | Addepar | Portfolio Data Analyst Intern - Summer 2027 ✅ All years welcome · prefers penultimate/final | Edinburgh, UK | 2026-11-16 | [Apply](https://job-boards.greenhouse.io/addepar1/jobs/8910310002) |
 | Addepar | Software Engineering Intern - Summer 2027 ✅ All years welcome · prefers penultimate/final | Edinburgh, UK | 2026-11-16 | [Apply](https://job-boards.greenhouse.io/addepar1/jobs/8927507002) |
 
+### Location unclear
+
+#### Internship
+
+| Company | Role | Location | First seen | |
+|---|---|---|---|---|
+| Salesforce | Summer 2027 Intern - Software Engineer ✅ | 2 Locations | 2026-12-14 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715) |
+
 ✅ the posting says first-year students can apply.
 
 “prefers …”: the posting welcomes first years but names the years it would rather have.
