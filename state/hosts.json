@@ -102,13 +102,6 @@
         "Disallow: /refreshFacet/"
       ]
     },
-    "careers.amd.com": {
-      "crawl_delay": 5.0,
-      "fetched_at": "2026-12-17T11:01:00+00:00",
-      "rules": [
-        "Allow: /"
-      ]
-    },
     "careers.smartrecruiters.com": {
       "crawl_delay": null,
       "fetched_at": "2026-12-17T10:01:00+00:00",
