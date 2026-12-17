@@ -4,10 +4,6 @@
       "retry_at": "2026-12-17T11:31:38+00:00",
       "strikes": 1
     },
-    "apply.workable.com": {
-      "retry_at": "2026-12-17T11:01:38+00:00",
-      "strikes": 1
-    },
     "boards-api.greenhouse.io": {
       "retry_at": "2026-12-17T11:31:38+00:00",
       "strikes": 1
