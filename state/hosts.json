@@ -1,12 +1,8 @@
 {
   "backoff": {
     "apply.careers.microsoft.com": {
-      "retry_at": "2026-12-17T11:31:38+00:00",
-      "strikes": 1
-    },
-    "boards-api.greenhouse.io": {
-      "retry_at": "2026-12-17T11:31:38+00:00",
-      "strikes": 1
+      "retry_at": "2026-12-17T12:31:06+00:00",
+      "strikes": 2
     },
     "wd1.myworkdayjobs.com": {
       "retry_at": "2026-12-17T12:01:12+00:00",
@@ -21,8 +17,8 @@
       "strikes": 3
     },
     "wd5.myworkdayjobs.com": {
-      "retry_at": "2026-12-17T11:30:57+00:00",
-      "strikes": 2
+      "retry_at": "2026-12-17T13:31:06+00:00",
+      "strikes": 3
     }
   },
   "robots": {
@@ -100,13 +96,6 @@
         "Disallow: /*/agent/",
         "Disallow: /*/ats/",
         "Disallow: /*/channel/"
-      ]
-    },
-    "boards-api.greenhouse.io": {
-      "crawl_delay": null,
-      "fetched_at": "2026-12-17T11:01:00+00:00",
-      "rules": [
-        "Disallow: /embed/"
       ]
     },
     "capitalone.wd12.myworkdayjobs.com": {
