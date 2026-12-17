@@ -50,12 +50,6 @@ and its trade-offs are written up in [DESIGN.md](DESIGN.md).
 | Bank of America | APAC / Singapore / Global Banking and Global Markets Insights Day ✅ | Unclear | 2026-12-17 | [Apply](https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/2/opp/15379-APAC-Singapore-Global-Banking-and-Global-Markets-Insights-Day/en-GB) |
 | Bank of America | APAC / Singapore / Global Technology Insights Day ✅ | Unclear | 2026-12-17 | [Apply](https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/2/opp/15380-APAC-Singapore-Global-Technology-Insights-Day/en-GB) |
 
-#### Internship
-
-| Company | Role | Location | First seen | |
-|---|---|---|---|---|
-| Salesforce | Summer 2027 Intern - Software Engineer ✅ | 2 Locations | 2026-12-14 | [Apply](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Bangalore/Summer-2027-Intern---Software-Engineer_JR337715) |
-
 ✅ the posting says first-year students can apply.
 
 “prefers …”: the posting welcomes first years but names the years it would rather have.
