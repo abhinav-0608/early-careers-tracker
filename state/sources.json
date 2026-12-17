@@ -883,7 +883,7 @@
     },
     "custom:amd": {
       "alerted": true,
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "empty_runs": 0,
       "failing_since": "2026-12-17T17:01:10+00:00",
       "has_returned_jobs": true,
