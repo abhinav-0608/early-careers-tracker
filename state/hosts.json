@@ -5,8 +5,8 @@
       "strikes": 2
     },
     "wd1.myworkdayjobs.com": {
-      "retry_at": "2026-12-17T12:01:12+00:00",
-      "strikes": 12
+      "retry_at": "2026-12-17T18:01:09+00:00",
+      "strikes": 13
     },
     "wd103.myworkdayjobs.com": {
       "retry_at": "2026-12-17T16:45:52+00:00",
@@ -32,7 +32,7 @@
     },
     "api.lever.co": {
       "crawl_delay": 1.0,
-      "fetched_at": "2026-12-16T12:01:00+00:00",
+      "fetched_at": "2026-12-17T12:01:00+00:00",
       "rules": [
         "Allow: /"
       ]

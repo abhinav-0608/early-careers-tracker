@@ -42,6 +42,12 @@ and its trade-offs are written up in [DESIGN.md](DESIGN.md).
 
 ### Location unclear
 
+#### Insight programme
+
+| Company | Role | Location | First seen | |
+|---|---|---|---|---|
+| Bank of America | APAC / Singapore / Global Banking and Global Markets Insights Day ✅ | Unclear | 2026-12-17 | [Apply](https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/2/opp/15379-APAC-Singapore-Global-Banking-and-Global-Markets-Insights-Day/en-GB) |
+
 #### Internship
 
 | Company | Role | Location | First seen | |
