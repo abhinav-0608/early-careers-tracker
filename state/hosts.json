@@ -1,9 +1,5 @@
 {
   "backoff": {
-    "apply.careers.microsoft.com": {
-      "retry_at": "2026-12-17T10:00:59+00:00",
-      "strikes": 1
-    },
     "wd1.myworkdayjobs.com": {
       "retry_at": "2026-12-17T12:01:12+00:00",
       "strikes": 12
@@ -17,8 +13,8 @@
       "strikes": 3
     },
     "wd5.myworkdayjobs.com": {
-      "retry_at": "2026-12-17T10:01:05+00:00",
-      "strikes": 5
+      "retry_at": "2026-12-17T10:31:12+00:00",
+      "strikes": 1
     }
   },
   "robots": {
@@ -86,7 +82,7 @@
     },
     "apply.workable.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-16T10:01:00+00:00",
+      "fetched_at": "2026-12-17T10:01:00+00:00",
       "rules": []
     },
     "bankcampuscareers.tal.net": {
@@ -115,7 +111,7 @@
     },
     "careers.smartrecruiters.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-16T09:45:00+00:00",
+      "fetched_at": "2026-12-17T10:01:00+00:00",
       "rules": []
     },
     "expedia.wd108.myworkdayjobs.com": {
