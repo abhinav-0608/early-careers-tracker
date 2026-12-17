@@ -677,6 +677,14 @@
       "basis": "insight programme; the posting does not say otherwise",
       "status": "eligible"
     },
+    "talnet:bank-of-america:15380": {
+      "basis": "insight programme; the posting does not say otherwise",
+      "status": "eligible"
+    },
+    "talnet:bank-of-america:15381": {
+      "basis": "insight programme; the posting does not say otherwise",
+      "status": "eligible"
+    },
     "talnet:jefferies:1781": {
       "status": "unclear"
     },
@@ -1175,6 +1183,50 @@
       "status": "open",
       "title": "APAC | Singapore | Global Banking and Global Markets Insights Day",
       "url": "https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/2/opp/15379-APAC-Singapore-Global-Banking-and-Global-Markets-Insights-Day/en-GB"
+    },
+    "talnet:bank-of-america:15380": {
+      "aliases": [],
+      "closed_at": null,
+      "company": "bank-of-america",
+      "eligibility": "insight programme; the posting does not say otherwise",
+      "fields": [
+        "software"
+      ],
+      "fingerprint": "bank-of-america|apac singapore global technology insights day|",
+      "first_seen": "2026-12-17T12:15:46+00:00",
+      "last_seen": "2026-12-17",
+      "locations": [],
+      "missing_runs": 0,
+      "notified": true,
+      "posted_at": null,
+      "region": "unclear",
+      "role_type": "insight",
+      "source": "talnet",
+      "status": "open",
+      "title": "APAC | Singapore | Global Technology Insights Day",
+      "url": "https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/2/opp/15380-APAC-Singapore-Global-Technology-Insights-Day/en-GB"
+    },
+    "talnet:bank-of-america:15381": {
+      "aliases": [],
+      "closed_at": null,
+      "company": "bank-of-america",
+      "eligibility": "insight programme; the posting does not say otherwise",
+      "fields": [
+        "quant"
+      ],
+      "fingerprint": "bank-of-america|apac hong kong global banking and global markets insights day|",
+      "first_seen": "2026-12-17T12:15:46+00:00",
+      "last_seen": "2026-12-17",
+      "locations": [],
+      "missing_runs": 0,
+      "notified": true,
+      "posted_at": null,
+      "region": "unclear",
+      "role_type": "insight",
+      "source": "talnet",
+      "status": "open",
+      "title": "APAC | Hong Kong | Global Banking and Global Markets Insights Day",
+      "url": "https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/2/opp/15381-APAC-Hong-Kong-Global-Banking-and-Global-Markets-Insights-Day/en-GB"
     },
     "talnet:jefferies:1933": {
       "aliases": [],

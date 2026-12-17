@@ -46,7 +46,9 @@ and its trade-offs are written up in [DESIGN.md](DESIGN.md).
 
 | Company | Role | Location | First seen | |
 |---|---|---|---|---|
+| Bank of America | APAC / Hong Kong / Global Banking and Global Markets Insights Day ✅ | Unclear | 2026-12-17 | [Apply](https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/2/opp/15381-APAC-Hong-Kong-Global-Banking-and-Global-Markets-Insights-Day/en-GB) |
 | Bank of America | APAC / Singapore / Global Banking and Global Markets Insights Day ✅ | Unclear | 2026-12-17 | [Apply](https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/2/opp/15379-APAC-Singapore-Global-Banking-and-Global-Markets-Insights-Day/en-GB) |
+| Bank of America | APAC / Singapore / Global Technology Insights Day ✅ | Unclear | 2026-12-17 | [Apply](https://bankcampuscareers.tal.net/vx/lang-en-GB/mobile-0/brand-4/candidate/so/pm/1/pl/2/opp/15380-APAC-Singapore-Global-Technology-Insights-Day/en-GB) |
 
 #### Internship
 
