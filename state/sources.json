@@ -4,7 +4,8 @@
     "Ashby: failing (HTTP 404)": "2026-12-18T02:16:11+00:00",
     "Ashby: returning no jobs": "2026-12-18T22:31:03+00:00",
     "Greenhouse: failing (HTTP 404)": "2026-12-18T20:15:54+00:00",
-    "Microsoft: rate limited (429)": "2026-12-18T03:30:58+00:00"
+    "Microsoft: rate limited (429)": "2026-12-18T03:30:58+00:00",
+    "Workday: blocked (Cloudflare 429)": "2026-12-18T22:45:51+00:00"
   },
   "pauses": {
     "workday": {
@@ -121,8 +122,8 @@
     },
     "ashby:character-ai": {
       "alerted": true,
-      "consecutive_failures": 2,
-      "empty_runs": 2,
+      "consecutive_failures": 3,
+      "empty_runs": 3,
       "failing_since": "2026-12-18T22:16:08+00:00",
       "has_returned_jobs": true,
       "last_alert_at": "2026-12-18T22:31:03+00:00"
@@ -2546,7 +2547,7 @@
       "empty_runs": 0,
       "failing_since": "2026-11-15T23:01:03+00:00",
       "has_returned_jobs": true,
-      "last_alert_at": "2026-12-14T20:15:45+00:00"
+      "last_alert_at": "2026-12-18T22:45:51+00:00"
     },
     "workday:houlihan-lokey": {
       "alerted": true,
@@ -2571,7 +2572,7 @@
       "empty_runs": 0,
       "failing_since": "2026-11-15T23:01:03+00:00",
       "has_returned_jobs": true,
-      "last_alert_at": "2026-12-14T20:15:45+00:00"
+      "last_alert_at": "2026-12-18T22:45:51+00:00"
     },
     "workday:intel": {
       "alerted": true,
