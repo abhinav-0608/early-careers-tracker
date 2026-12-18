@@ -4,7 +4,6 @@
     "Ashby: failing (HTTP 404)": "2026-12-17T02:01:15+00:00",
     "Greenhouse: failing (HTTP 404)": "2026-12-17T20:03:45+00:00",
     "Greenhouse: rate limited (429)": "2026-12-17T11:01:38+00:00",
-    "Microsoft: rate limited (429)": "2026-12-17T00:01:19+00:00",
     "Workday: blocked (Cloudflare 429)": "2026-12-17T21:45:55+00:00"
   },
   "pauses": {
@@ -878,7 +877,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-17T23:01:00+00:00",
+      "interval_polled_at": "2026-12-18T00:01:00+00:00",
       "last_alert_at": null
     },
     "custom:amd": {
@@ -896,7 +895,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-17T23:01:00+00:00",
+      "interval_polled_at": "2026-12-18T00:01:00+00:00",
       "last_alert_at": null
     },
     "custom:google": {
@@ -905,7 +904,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-17T23:01:00+00:00",
+      "interval_polled_at": "2026-12-18T00:01:00+00:00",
       "last_alert_at": null
     },
     "custom:google-deepmind": {
@@ -914,7 +913,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": false,
-      "interval_polled_at": "2026-12-17T23:01:00+00:00",
+      "interval_polled_at": "2026-12-18T00:01:00+00:00",
       "last_alert_at": null
     },
     "custom:hsbc": {
@@ -927,11 +926,11 @@
     },
     "custom:microsoft": {
       "alerted": false,
-      "consecutive_failures": 1,
+      "consecutive_failures": 0,
       "empty_runs": 0,
-      "failing_since": "2026-12-17T23:29:49+00:00",
+      "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-17T22:31:00+00:00",
+      "interval_polled_at": "2026-12-18T00:01:00+00:00",
       "last_alert_at": null
     },
     "greenhouse:abnormal-ai": {
@@ -2236,7 +2235,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-17T23:01:00+00:00",
+      "interval_polled_at": "2026-12-18T00:01:00+00:00",
       "last_alert_at": null
     },
     "smartrecruiters:canva": {
@@ -2245,7 +2244,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-17T23:01:00+00:00",
+      "interval_polled_at": "2026-12-18T00:01:00+00:00",
       "last_alert_at": null
     },
     "smartrecruiters:servicenow": {
@@ -2254,7 +2253,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-17T23:01:00+00:00",
+      "interval_polled_at": "2026-12-18T00:01:00+00:00",
       "last_alert_at": null
     },
     "talnet:bank-of-america": {
@@ -2295,7 +2294,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-17T23:01:00+00:00",
+      "interval_polled_at": "2026-12-18T00:01:00+00:00",
       "last_alert_at": null
     },
     "workable:hugging-face": {
@@ -2304,7 +2303,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-17T23:01:00+00:00",
+      "interval_polled_at": "2026-12-18T00:01:00+00:00",
       "last_alert_at": null
     },
     "workable:portswigger": {

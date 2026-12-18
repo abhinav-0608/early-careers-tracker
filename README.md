@@ -26,6 +26,7 @@ and its trade-offs are written up in [DESIGN.md](DESIGN.md).
 
 | Company | Role | Location | First seen | |
 |---|---|---|---|---|
+| 🔥 **Morgan Stanley** | 2027 Insight into Technology Apprenticeships at Morgan Stanley (London) ✅ | Unclear | 2026-12-18 | [Apply](https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/2/opp/22743-2027-Insight-into-Technology-Apprenticeships-at-Morgan-Stanley-London/en-GB) |
 | 🔥 **Morgan Stanley** | Insight into Technology Apprenticeships at Morgan Stanley (Glasgow) ✅ | Unclear | 2026-11-15 | [Apply](https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/2/opp/22461-Insight-into-Technology-Apprenticeships-at-Morgan-Stanley-Glasgow/en-GB) |
 | GSA Capital | General Trading & Technology Insight Programme - 2027 ✅ | London | 2026-11-15 | [Apply](https://job-boards.greenhouse.io/gsacapital/jobs/8870173002) |
 | GSA Capital | Women in Trading & Technology Insight Programme - 2027 ✅ | London | 2026-11-15 | [Apply](https://job-boards.greenhouse.io/gsacapital/jobs/8518528002) |
@@ -54,7 +55,7 @@ and its trade-offs are written up in [DESIGN.md](DESIGN.md).
 
 “prefers …”: the posting welcomes first years but names the years it would rather have.
 
-Last updated 2026-12-17.
+Last updated 2026-12-18.
 
 <details>
 <summary>69 companies in scope cannot be polled</summary>
