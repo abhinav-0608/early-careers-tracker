@@ -5,8 +5,8 @@
       "strikes": 5
     },
     "wd1.myworkdayjobs.com": {
-      "retry_at": "2026-12-18T11:01:15+00:00",
-      "strikes": 4
+      "retry_at": "2026-12-18T17:01:13+00:00",
+      "strikes": 5
     },
     "wd103.myworkdayjobs.com": {
       "retry_at": "2026-12-18T16:45:47+00:00",
@@ -235,7 +235,7 @@
     },
     "www.amazon.jobs": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-17T11:01:00+00:00",
+      "fetched_at": "2026-12-18T11:01:00+00:00",
       "rules": [
         "Disallow: /internal",
         "Disallow: /en/internal",
@@ -253,7 +253,7 @@
     },
     "www.google.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-17T11:01:00+00:00",
+      "fetched_at": "2026-12-18T11:01:00+00:00",
       "rules": [
         "Disallow: /search",
         "Allow: /search/about",
