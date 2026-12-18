@@ -123,7 +123,7 @@
     "ashby:character-ai": {
       "alerted": true,
       "consecutive_failures": 3,
-      "empty_runs": 3,
+      "empty_runs": 4,
       "failing_since": "2026-12-18T22:16:08+00:00",
       "has_returned_jobs": true,
       "last_alert_at": "2026-12-18T22:31:03+00:00"
