@@ -121,12 +121,12 @@
       "last_alert_at": null
     },
     "ashby:character-ai": {
-      "alerted": true,
-      "consecutive_failures": 3,
-      "empty_runs": 7,
-      "failing_since": "2026-12-18T22:16:08+00:00",
-      "has_returned_jobs": true,
-      "last_alert_at": "2026-12-18T22:31:03+00:00"
+      "alerted": false,
+      "consecutive_failures": 0,
+      "empty_runs": 0,
+      "failing_since": null,
+      "has_returned_jobs": false,
+      "last_alert_at": null
     },
     "ashby:checkout-com": {
       "alerted": false,
