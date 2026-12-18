@@ -2,6 +2,7 @@
   "alert_groups": {
     "AMD: blocked by robots.txt": "2026-12-18T17:16:08+00:00",
     "Ashby: failing (HTTP 404)": "2026-12-18T02:16:11+00:00",
+    "Ashby: returning no jobs": "2026-12-18T22:31:03+00:00",
     "Greenhouse: failing (HTTP 404)": "2026-12-18T20:15:54+00:00",
     "Microsoft: rate limited (429)": "2026-12-18T03:30:58+00:00"
   },
@@ -119,12 +120,12 @@
       "last_alert_at": null
     },
     "ashby:character-ai": {
-      "alerted": false,
-      "consecutive_failures": 1,
-      "empty_runs": 1,
+      "alerted": true,
+      "consecutive_failures": 2,
+      "empty_runs": 2,
       "failing_since": "2026-12-18T22:16:08+00:00",
       "has_returned_jobs": true,
-      "last_alert_at": null
+      "last_alert_at": "2026-12-18T22:31:03+00:00"
     },
     "ashby:checkout-com": {
       "alerted": false,
