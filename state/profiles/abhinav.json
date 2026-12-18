@@ -465,14 +465,6 @@
       "status": "ineligible",
       "why": "Enrolled in the Penultimate academic year of a Bachelor’s or Master’s degree"
     },
-    "custom:hsbc:1a4a623890fc4f26": {
-      "basis": "(private)",
-      "status": "eligible"
-    },
-    "custom:hsbc:3731fb09f8df59c1": {
-      "basis": "(private)",
-      "status": "eligible"
-    },
     "custom:jpmorgan-chase:210775780": {
       "status": "unclear"
     },
@@ -833,7 +825,7 @@
       "first_seen": "2026-11-16T23:13:40+00:00",
       "last_seen": "2026-12-18",
       "locations": [],
-      "missing_runs": 0,
+      "missing_runs": 1,
       "notified": true,
       "posted_at": null,
       "region": "uk",
@@ -855,7 +847,7 @@
       "first_seen": "2026-11-16T23:13:40+00:00",
       "last_seen": "2026-12-18",
       "locations": [],
-      "missing_runs": 0,
+      "missing_runs": 1,
       "notified": true,
       "posted_at": null,
       "region": "uk",
