@@ -2274,12 +2274,12 @@
       "last_alert_at": null
     },
     "talnet:morgan-stanley": {
-      "alerted": true,
-      "consecutive_failures": 3,
+      "alerted": false,
+      "consecutive_failures": 0,
       "empty_runs": 0,
-      "failing_since": "2026-12-19T07:45:46+00:00",
+      "failing_since": null,
       "has_returned_jobs": true,
-      "last_alert_at": "2026-12-19T08:01:12+00:00"
+      "last_alert_at": null
     },
     "talnet:nomura": {
       "alerted": false,
