@@ -1,5 +1,9 @@
 {
   "backoff": {
+    "apply.careers.microsoft.com": {
+      "retry_at": "2026-12-19T07:15:57+00:00",
+      "strikes": 1
+    },
     "wd1.myworkdayjobs.com": {
       "retry_at": "2026-12-19T12:30:56+00:00",
       "strikes": 6
@@ -46,7 +50,7 @@
     },
     "apply.careers.hsbc.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-18T06:45:00+00:00",
+      "fetched_at": "2026-12-19T06:45:00+00:00",
       "rules": [
         "Disallow: /applybutton/",
         "Disallow: /talentcommunity/",
