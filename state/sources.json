@@ -4,7 +4,8 @@
     "Ashby: failing (HTTP 404)": "2026-12-19T02:31:02+00:00",
     "Ashby: returning no jobs": "2026-12-18T22:31:03+00:00",
     "Greenhouse: failing (HTTP 404)": "2026-12-18T20:15:54+00:00",
-    "Workday: blocked (Cloudflare 429)": "2026-12-18T22:45:51+00:00"
+    "Workday: blocked (Cloudflare 429)": "2026-12-18T22:45:51+00:00",
+    "tal.net: failing (error)": "2026-12-19T08:01:12+00:00"
   },
   "pauses": {
     "workday": {
@@ -2273,12 +2274,12 @@
       "last_alert_at": null
     },
     "talnet:morgan-stanley": {
-      "alerted": false,
-      "consecutive_failures": 1,
+      "alerted": true,
+      "consecutive_failures": 2,
       "empty_runs": 0,
       "failing_since": "2026-12-19T07:45:46+00:00",
       "has_returned_jobs": true,
-      "last_alert_at": null
+      "last_alert_at": "2026-12-19T08:01:12+00:00"
     },
     "talnet:nomura": {
       "alerted": false,
