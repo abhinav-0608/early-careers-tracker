@@ -219,16 +219,6 @@
         "Disallow: /refreshFacet/"
       ]
     },
-    "sonyglobal.wd1.myworkdayjobs.com": {
-      "crawl_delay": null,
-      "fetched_at": "2026-12-12T16:30:00+00:00",
-      "rules": [
-        "Allow: /SonyGlobalCareers/",
-        "Allow: /SonyJapanCareers/",
-        "Allow: /Sony_Europe_Careers/",
-        "Disallow: /refreshFacet/"
-      ]
-    },
     "www.amazon.jobs": {
       "crawl_delay": null,
       "fetched_at": "2026-12-19T11:15:00+00:00",
