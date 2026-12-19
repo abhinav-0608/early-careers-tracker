@@ -1,8 +1,8 @@
 {
   "backoff": {
     "wd1.myworkdayjobs.com": {
-      "retry_at": "2026-12-19T06:31:19+00:00",
-      "strikes": 5
+      "retry_at": "2026-12-19T12:30:56+00:00",
+      "strikes": 6
     },
     "wd103.myworkdayjobs.com": {
       "retry_at": "2026-12-19T10:45:51+00:00",
@@ -13,8 +13,8 @@
       "strikes": 11
     },
     "wd5.myworkdayjobs.com": {
-      "retry_at": "2026-12-19T06:31:16+00:00",
-      "strikes": 1
+      "retry_at": "2026-12-19T07:30:56+00:00",
+      "strikes": 2
     }
   },
   "robots": {
