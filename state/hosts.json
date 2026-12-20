@@ -1,9 +1,5 @@
 {
   "backoff": {
-    "apply.careers.microsoft.com": {
-      "retry_at": "2026-12-20T11:15:45+00:00",
-      "strikes": 1
-    },
     "wd1.myworkdayjobs.com": {
       "retry_at": "2026-12-20T12:30:56+00:00",
       "strikes": 10
@@ -225,7 +221,7 @@
     },
     "www.amazon.jobs": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-19T11:15:00+00:00",
+      "fetched_at": "2026-12-20T11:15:00+00:00",
       "rules": [
         "Disallow: /internal",
         "Disallow: /en/internal",
@@ -243,7 +239,7 @@
     },
     "www.google.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-19T11:15:00+00:00",
+      "fetched_at": "2026-12-20T11:15:00+00:00",
       "rules": [
         "Disallow: /search",
         "Allow: /search/about",
