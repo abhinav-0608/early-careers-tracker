@@ -5,8 +5,8 @@
       "strikes": 4
     },
     "wd1.myworkdayjobs.com": {
-      "retry_at": "2026-12-21T06:31:01+00:00",
-      "strikes": 13
+      "retry_at": "2026-12-21T12:31:00+00:00",
+      "strikes": 14
     },
     "wd103.myworkdayjobs.com": {
       "retry_at": "2026-12-21T10:46:06+00:00",
@@ -17,8 +17,8 @@
       "strikes": 19
     },
     "wd5.myworkdayjobs.com": {
-      "retry_at": "2026-12-21T06:31:01+00:00",
-      "strikes": 9
+      "retry_at": "2026-12-21T07:01:00+00:00",
+      "strikes": 1
     }
   },
   "robots": {
@@ -180,7 +180,7 @@
     },
     "nvidia.wd5.myworkdayjobs.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-19T05:31:00+00:00",
+      "fetched_at": "2026-12-21T06:31:00+00:00",
       "rules": [
         "Allow: /NVIDIAExternalCareerSite/",
         "Disallow: /NVIDIAExternalCareerSiteResearch/",
