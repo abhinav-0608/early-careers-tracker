@@ -1,8 +1,8 @@
 {
   "backoff": {
     "apply.careers.microsoft.com": {
-      "retry_at": "2026-12-21T05:01:09+00:00",
-      "strikes": 3
+      "retry_at": "2026-12-21T09:01:10+00:00",
+      "strikes": 4
     },
     "wd1.myworkdayjobs.com": {
       "retry_at": "2026-12-21T06:31:01+00:00",
@@ -91,7 +91,7 @@
     },
     "bankcampuscareers.tal.net": {
       "crawl_delay": 10.0,
-      "fetched_at": "2026-12-20T05:01:00+00:00",
+      "fetched_at": "2026-12-21T05:01:00+00:00",
       "rules": [
         "Disallow: /*/agent/",
         "Disallow: /*/ats/",
@@ -148,7 +148,7 @@
     },
     "jefferies.tal.net": {
       "crawl_delay": 10.0,
-      "fetched_at": "2026-12-20T05:01:00+00:00",
+      "fetched_at": "2026-12-21T05:01:00+00:00",
       "rules": [
         "Disallow: /*/agent/",
         "Disallow: /*/ats/",
@@ -162,7 +162,7 @@
     },
     "morganstanley.tal.net": {
       "crawl_delay": 10.0,
-      "fetched_at": "2026-12-20T05:01:00+00:00",
+      "fetched_at": "2026-12-21T05:01:00+00:00",
       "rules": [
         "Disallow: /*/agent/",
         "Disallow: /*/ats/",
@@ -171,7 +171,7 @@
     },
     "nomuracampus.tal.net": {
       "crawl_delay": 10.0,
-      "fetched_at": "2026-12-20T05:01:00+00:00",
+      "fetched_at": "2026-12-21T05:01:00+00:00",
       "rules": [
         "Disallow: /*/agent/",
         "Disallow: /*/ats/",
