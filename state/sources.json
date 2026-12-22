@@ -1,7 +1,7 @@
 {
   "alert_groups": {
     "AMD: blocked by robots.txt": "2026-12-21T17:45:48+00:00",
-    "Ashby: failing (HTTP 404)": "2026-12-21T02:46:06+00:00",
+    "Ashby: failing (HTTP 404)": "2026-12-22T03:01:06+00:00",
     "Ashby: returning no jobs": "2026-12-22T01:01:09+00:00",
     "Greenhouse: failing (HTTP 404)": "2026-12-21T20:45:49+00:00",
     "Microsoft: rate limited (429)": "2026-12-21T03:01:09+00:00",
@@ -190,7 +190,7 @@
       "empty_runs": 0,
       "failing_since": "2026-11-30T23:45:43+00:00",
       "has_returned_jobs": true,
-      "last_alert_at": "2026-12-21T02:46:06+00:00"
+      "last_alert_at": "2026-12-22T03:01:06+00:00"
     },
     "ashby:decagon": {
       "alerted": false,
@@ -406,7 +406,7 @@
       "empty_runs": 0,
       "failing_since": "2026-12-09T08:45:49+00:00",
       "has_returned_jobs": true,
-      "last_alert_at": "2026-12-21T02:46:06+00:00"
+      "last_alert_at": "2026-12-22T03:01:06+00:00"
     },
     "ashby:linear": {
       "alerted": false,
@@ -927,7 +927,7 @@
     },
     "custom:microsoft": {
       "alerted": false,
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "empty_runs": 0,
       "failing_since": "2026-12-22T02:31:14+00:00",
       "has_returned_jobs": true,
