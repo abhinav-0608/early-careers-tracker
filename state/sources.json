@@ -2,6 +2,7 @@
   "alert_groups": {
     "AMD: blocked by robots.txt": "2026-12-21T17:45:48+00:00",
     "Ashby: failing (HTTP 404)": "2026-12-21T02:46:06+00:00",
+    "Ashby: returning no jobs": "2026-12-22T01:01:09+00:00",
     "Greenhouse: failing (HTTP 404)": "2026-12-21T20:45:49+00:00",
     "Microsoft: rate limited (429)": "2026-12-21T03:01:09+00:00",
     "Workday: blocked (Cloudflare 429)": "2026-12-22T00:31:01+00:00"
@@ -840,12 +841,12 @@
       "last_alert_at": null
     },
     "ashby:world-labs": {
-      "alerted": false,
-      "consecutive_failures": 1,
-      "empty_runs": 1,
+      "alerted": true,
+      "consecutive_failures": 2,
+      "empty_runs": 2,
       "failing_since": "2026-12-22T00:45:46+00:00",
       "has_returned_jobs": true,
-      "last_alert_at": null
+      "last_alert_at": "2026-12-22T01:01:09+00:00"
     },
     "ashby:writer": {
       "alerted": false,
