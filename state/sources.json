@@ -2694,13 +2694,13 @@
       "last_alert_at": "2026-12-22T00:31:01+00:00"
     },
     "workday:nvidia": {
-      "alerted": true,
-      "consecutive_failures": 3,
+      "alerted": false,
+      "consecutive_failures": 0,
       "empty_runs": 0,
-      "failing_since": "2026-12-19T17:01:11+00:00",
+      "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-19T13:01:00+00:00",
-      "last_alert_at": "2026-12-21T00:31:01+00:00"
+      "interval_polled_at": "2026-12-22T14:01:00+00:00",
+      "last_alert_at": null
     },
     "workday:paypal": {
       "alerted": true,
