@@ -1,5 +1,13 @@
 {
   "backoff": {
+    "apply.careers.microsoft.com": {
+      "retry_at": "2026-12-22T22:01:05+00:00",
+      "strikes": 1
+    },
+    "boards-api.greenhouse.io": {
+      "retry_at": "2026-12-22T22:01:05+00:00",
+      "strikes": 1
+    },
     "wd1.myworkdayjobs.com": {
       "retry_at": "2026-12-22T22:31:01+00:00",
       "strikes": 3
