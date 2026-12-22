@@ -843,7 +843,7 @@
     "ashby:world-labs": {
       "alerted": true,
       "consecutive_failures": 3,
-      "empty_runs": 4,
+      "empty_runs": 5,
       "failing_since": "2026-12-22T00:45:46+00:00",
       "has_returned_jobs": true,
       "last_alert_at": "2026-12-22T01:01:09+00:00"
