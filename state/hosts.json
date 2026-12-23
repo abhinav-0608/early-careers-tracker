@@ -62,7 +62,7 @@
     },
     "apply.careers.microsoft.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-22T01:31:00+00:00",
+      "fetched_at": "2026-12-23T02:01:00+00:00",
       "rules": [
         "Disallow: /",
         "Allow: /$",
