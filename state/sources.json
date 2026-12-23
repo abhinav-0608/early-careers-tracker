@@ -3,7 +3,6 @@
     "AMD: blocked by robots.txt": "2026-12-22T18:01:13+00:00",
     "Ashby: failing (HTTP 404)": "2026-12-23T03:01:07+00:00",
     "Greenhouse: failing (HTTP 404)": "2026-12-22T21:01:20+00:00",
-    "Microsoft: rate limited (429)": "2026-12-22T04:01:11+00:00",
     "Workday: blocked (Cloudflare 429)": "2026-12-23T01:30:59+00:00"
   },
   "pauses": {
