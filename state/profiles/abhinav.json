@@ -683,6 +683,10 @@
     "talnet:jefferies:1833": {
       "status": "unclear"
     },
+    "talnet:jefferies:1967": {
+      "status": "ineligible",
+      "why": "You should have a strong academic background and be in your penultimate year of study, p"
+    },
     "talnet:jefferies:1991": {
       "status": "unclear"
     },
