@@ -991,17 +991,17 @@
     },
     "greenhouse:algolia": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-23T17:01:12+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
     "greenhouse:anduril": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-23T17:01:12+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1175,9 +1175,9 @@
     },
     "greenhouse:cockroach-labs": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-23T17:01:12+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1191,9 +1191,9 @@
     },
     "greenhouse:complyadvantage": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-23T17:01:12+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1423,17 +1423,17 @@
     },
     "greenhouse:gong": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-23T17:01:12+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
     "greenhouse:grafana-labs": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-23T17:01:12+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1527,9 +1527,9 @@
     },
     "greenhouse:intercom": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-23T17:01:12+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1575,9 +1575,9 @@
     },
     "greenhouse:lattice": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-23T17:01:12+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1703,9 +1703,9 @@
     },
     "greenhouse:pagerduty": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-23T17:01:12+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1863,9 +1863,9 @@
     },
     "greenhouse:samsara": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-23T17:01:12+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -1911,9 +1911,9 @@
     },
     "greenhouse:sourcegraph": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-23T17:01:12+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -2055,9 +2055,9 @@
     },
     "greenhouse:verkada": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-23T17:01:12+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
@@ -2119,9 +2119,9 @@
     },
     "greenhouse:zipline": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2026-12-23T17:01:12+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
