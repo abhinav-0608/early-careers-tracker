@@ -3,7 +3,8 @@
     "AMD: blocked by robots.txt": "2026-12-22T18:01:13+00:00",
     "Ashby: failing (HTTP 404)": "2026-12-22T03:01:06+00:00",
     "Greenhouse: failing (HTTP 404)": "2026-12-22T21:01:20+00:00",
-    "Microsoft: rate limited (429)": "2026-12-22T04:01:11+00:00"
+    "Microsoft: rate limited (429)": "2026-12-22T04:01:11+00:00",
+    "Workday: blocked (Cloudflare 429)": "2026-12-23T01:30:59+00:00"
   },
   "pauses": {
     "workday": {
@@ -876,7 +877,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-23T00:31:00+00:00",
+      "interval_polled_at": "2026-12-23T01:30:00+00:00",
       "last_alert_at": null
     },
     "custom:amd": {
@@ -894,7 +895,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-23T00:31:00+00:00",
+      "interval_polled_at": "2026-12-23T01:30:00+00:00",
       "last_alert_at": null
     },
     "custom:google": {
@@ -903,7 +904,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-23T00:31:00+00:00",
+      "interval_polled_at": "2026-12-23T01:30:00+00:00",
       "last_alert_at": null
     },
     "custom:google-deepmind": {
@@ -912,7 +913,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": false,
-      "interval_polled_at": "2026-12-23T00:31:00+00:00",
+      "interval_polled_at": "2026-12-23T01:30:00+00:00",
       "last_alert_at": null
     },
     "custom:hsbc": {
@@ -2234,7 +2235,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-23T00:31:00+00:00",
+      "interval_polled_at": "2026-12-23T01:30:00+00:00",
       "last_alert_at": null
     },
     "smartrecruiters:canva": {
@@ -2243,7 +2244,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-23T00:31:00+00:00",
+      "interval_polled_at": "2026-12-23T01:30:00+00:00",
       "last_alert_at": null
     },
     "smartrecruiters:servicenow": {
@@ -2252,7 +2253,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-23T00:31:00+00:00",
+      "interval_polled_at": "2026-12-23T01:30:00+00:00",
       "last_alert_at": null
     },
     "talnet:bank-of-america": {
@@ -2293,7 +2294,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-23T00:31:00+00:00",
+      "interval_polled_at": "2026-12-23T01:30:00+00:00",
       "last_alert_at": null
     },
     "workable:hugging-face": {
@@ -2302,7 +2303,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-23T00:31:00+00:00",
+      "interval_polled_at": "2026-12-23T01:30:00+00:00",
       "last_alert_at": null
     },
     "workable:portswigger": {
@@ -2311,7 +2312,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-23T00:31:00+00:00",
+      "interval_polled_at": "2026-12-23T01:30:00+00:00",
       "last_alert_at": null
     },
     "workable:starling-bank": {
@@ -2320,7 +2321,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-23T00:31:00+00:00",
+      "interval_polled_at": "2026-12-23T01:30:00+00:00",
       "last_alert_at": null
     },
     "workable:trail-of-bits": {
@@ -2329,7 +2330,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-23T00:31:00+00:00",
+      "interval_polled_at": "2026-12-23T01:30:00+00:00",
       "last_alert_at": null
     },
     "workable:trexquant": {
@@ -2338,7 +2339,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-23T00:31:00+00:00",
+      "interval_polled_at": "2026-12-23T01:30:00+00:00",
       "last_alert_at": null
     },
     "workday:abrdn": {
@@ -2356,7 +2357,7 @@
       "failing_since": "2026-12-19T17:01:11+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-12-19T13:31:00+00:00",
-      "last_alert_at": "2026-12-21T00:31:01+00:00"
+      "last_alert_at": "2026-12-23T01:30:59+00:00"
     },
     "workday:arctic-wolf": {
       "alerted": true,
@@ -2449,7 +2450,7 @@
       "failing_since": "2026-11-16T07:15:39+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-11-16T06:15:00+00:00",
-      "last_alert_at": "2026-12-21T00:31:01+00:00"
+      "last_alert_at": "2026-12-23T01:30:59+00:00"
     },
     "workday:cme-group": {
       "alerted": true,
@@ -2466,7 +2467,7 @@
       "failing_since": "2026-11-16T07:15:39+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-11-16T06:15:00+00:00",
-      "last_alert_at": "2026-12-21T00:31:01+00:00"
+      "last_alert_at": "2026-12-23T01:30:59+00:00"
     },
     "workday:deutsche-bank": {
       "alerted": true,
@@ -2493,7 +2494,7 @@
       "failing_since": "2026-11-16T07:15:39+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-11-16T06:15:00+00:00",
-      "last_alert_at": "2026-12-21T00:31:01+00:00"
+      "last_alert_at": "2026-12-23T01:30:59+00:00"
     },
     "workday:factset": {
       "alerted": false,
@@ -2528,7 +2529,7 @@
       "failing_since": "2026-11-16T07:15:39+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-11-16T06:15:00+00:00",
-      "last_alert_at": "2026-12-21T00:31:01+00:00"
+      "last_alert_at": "2026-12-23T01:30:59+00:00"
     },
     "workday:fiserv": {
       "alerted": true,
@@ -2537,7 +2538,7 @@
       "failing_since": "2026-11-16T07:15:39+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-11-16T06:15:00+00:00",
-      "last_alert_at": "2026-12-21T00:31:01+00:00"
+      "last_alert_at": "2026-12-23T01:30:59+00:00"
     },
     "workday:g-research": {
       "alerted": true,
@@ -2562,7 +2563,7 @@
       "failing_since": "2026-11-16T07:15:39+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-11-16T06:15:00+00:00",
-      "last_alert_at": "2026-12-21T00:31:01+00:00"
+      "last_alert_at": "2026-12-23T01:30:59+00:00"
     },
     "workday:ig-group": {
       "alerted": true,
@@ -2596,7 +2597,7 @@
       "empty_runs": 0,
       "failing_since": "2026-11-16T07:15:39+00:00",
       "has_returned_jobs": true,
-      "last_alert_at": "2026-12-21T00:31:01+00:00"
+      "last_alert_at": "2026-12-23T01:30:59+00:00"
     },
     "workday:lloyds-banking-group": {
       "alerted": true,
@@ -2646,7 +2647,7 @@
       "empty_runs": 0,
       "failing_since": "2026-11-16T07:15:39+00:00",
       "has_returned_jobs": true,
-      "last_alert_at": "2026-12-21T00:31:01+00:00"
+      "last_alert_at": "2026-12-23T01:30:59+00:00"
     },
     "workday:mizuho": {
       "alerted": true,
@@ -2663,7 +2664,7 @@
       "failing_since": "2026-11-16T07:15:39+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-11-16T06:15:00+00:00",
-      "last_alert_at": "2026-12-21T00:31:01+00:00"
+      "last_alert_at": "2026-12-23T01:30:59+00:00"
     },
     "workday:mufg": {
       "alerted": true,
@@ -2698,7 +2699,7 @@
       "failing_since": "2026-12-22T18:01:13+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-12-22T14:01:00+00:00",
-      "last_alert_at": null
+      "last_alert_at": "2026-12-23T01:30:59+00:00"
     },
     "workday:paypal": {
       "alerted": true,
@@ -2724,7 +2725,7 @@
       "empty_runs": 0,
       "failing_since": "2026-11-16T07:15:39+00:00",
       "has_returned_jobs": true,
-      "last_alert_at": "2026-12-21T00:31:01+00:00"
+      "last_alert_at": "2026-12-23T01:30:59+00:00"
     },
     "workday:qualys": {
       "alerted": true,
@@ -2732,7 +2733,7 @@
       "empty_runs": 0,
       "failing_since": "2026-11-16T07:15:39+00:00",
       "has_returned_jobs": true,
-      "last_alert_at": "2026-12-21T00:31:01+00:00"
+      "last_alert_at": "2026-12-23T01:30:59+00:00"
     },
     "workday:rothschild-and-co": {
       "alerted": true,
@@ -2802,7 +2803,7 @@
       "failing_since": "2026-11-16T07:15:39+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-11-16T06:15:00+00:00",
-      "last_alert_at": "2026-12-21T00:31:01+00:00"
+      "last_alert_at": "2026-12-23T01:30:59+00:00"
     },
     "workday:state-street": {
       "alerted": true,
@@ -2819,7 +2820,7 @@
       "empty_runs": 0,
       "failing_since": "2026-11-16T07:15:39+00:00",
       "has_returned_jobs": true,
-      "last_alert_at": "2026-12-21T00:31:01+00:00"
+      "last_alert_at": "2026-12-23T01:30:59+00:00"
     },
     "workday:td": {
       "alerted": true,
@@ -2853,7 +2854,7 @@
       "failing_since": "2026-11-16T07:15:39+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-11-16T06:15:00+00:00",
-      "last_alert_at": "2026-12-21T00:31:01+00:00"
+      "last_alert_at": "2026-12-23T01:30:59+00:00"
     },
     "workday:visa": {
       "alerted": true,
@@ -2862,7 +2863,7 @@
       "failing_since": "2026-11-16T07:15:39+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-11-16T06:15:00+00:00",
-      "last_alert_at": "2026-12-21T00:31:01+00:00"
+      "last_alert_at": "2026-12-23T01:30:59+00:00"
     },
     "workday:wellington-management": {
       "alerted": true,
@@ -2870,7 +2871,7 @@
       "empty_runs": 0,
       "failing_since": "2026-11-16T07:15:39+00:00",
       "has_returned_jobs": true,
-      "last_alert_at": "2026-12-21T00:31:01+00:00"
+      "last_alert_at": "2026-12-23T01:30:59+00:00"
     },
     "workday:wells-fargo": {
       "alerted": true,
@@ -2888,7 +2889,7 @@
       "failing_since": "2026-11-16T07:15:39+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-11-16T06:15:00+00:00",
-      "last_alert_at": "2026-12-21T00:31:01+00:00"
+      "last_alert_at": "2026-12-23T01:30:59+00:00"
     }
   },
   "version": 2
