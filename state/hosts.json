@@ -4,10 +4,6 @@
       "retry_at": "2026-12-23T20:31:05+00:00",
       "strikes": 4
     },
-    "boards-api.greenhouse.io": {
-      "retry_at": "2026-12-23T17:31:12+00:00",
-      "strikes": 1
-    },
     "wd1.myworkdayjobs.com": {
       "retry_at": "2026-12-23T18:31:05+00:00",
       "strikes": 3
@@ -21,8 +17,8 @@
       "strikes": 5
     },
     "wd5.myworkdayjobs.com": {
-      "retry_at": "2026-12-23T17:31:04+00:00",
-      "strikes": 6
+      "retry_at": "2026-12-23T23:30:20+00:00",
+      "strikes": 7
     }
   },
   "robots": {
