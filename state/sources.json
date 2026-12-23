@@ -2,7 +2,6 @@
   "alert_groups": {
     "AMD: blocked by robots.txt": "2026-12-22T18:01:13+00:00",
     "Ashby: failing (HTTP 404)": "2026-12-22T03:01:06+00:00",
-    "Ashby: returning no jobs": "2026-12-22T01:01:09+00:00",
     "Greenhouse: failing (HTTP 404)": "2026-12-22T21:01:20+00:00",
     "Microsoft: rate limited (429)": "2026-12-22T04:01:11+00:00"
   },
