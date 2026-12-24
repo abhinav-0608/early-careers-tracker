@@ -13,8 +13,8 @@
       "strikes": 7
     },
     "wd5.myworkdayjobs.com": {
-      "retry_at": "2026-12-24T05:31:21+00:00",
-      "strikes": 8
+      "retry_at": "2026-12-24T06:01:00+00:00",
+      "strikes": 1
     }
   },
   "robots": {
@@ -35,7 +35,7 @@
     },
     "apple.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-23T04:31:00+00:00",
+      "fetched_at": "2026-12-24T05:31:00+00:00",
       "rules": [
         "Disallow: /*shop/browse/overlay/*",
         "Disallow: /*shop/iphone/payments/overlay/*",
@@ -144,7 +144,7 @@
     },
     "jobs.apple.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-23T04:31:00+00:00",
+      "fetched_at": "2026-12-24T05:31:00+00:00",
       "rules": []
     },
     "morganstanley.tal.net": {
@@ -167,7 +167,7 @@
     },
     "nvidia.wd5.myworkdayjobs.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-22T14:01:00+00:00",
+      "fetched_at": "2026-12-24T05:31:00+00:00",
       "rules": [
         "Allow: /NVIDIAExternalCareerSite/",
         "Disallow: /NVIDIAExternalCareerSiteResearch/",
@@ -186,7 +186,7 @@
     },
     "salesforce.wd12.myworkdayjobs.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-23T02:31:00+00:00",
+      "fetched_at": "2026-12-24T05:31:00+00:00",
       "rules": [
         "Allow: /External_Career_Site/",
         "Allow: /Futureforce_NewGradRoles/",
