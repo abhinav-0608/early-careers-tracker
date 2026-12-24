@@ -2,7 +2,7 @@
   "alert_groups": {
     "AMD: blocked by robots.txt": "2026-12-24T18:31:01+00:00",
     "Ashby: failing (HTTP 404)": "2026-12-24T03:01:10+00:00",
-    "Greenhouse: failing (HTTP 404)": "2026-12-23T21:01:22+00:00",
+    "Greenhouse: failing (HTTP 404)": "2026-12-24T21:15:59+00:00",
     "Microsoft: rate limited (429)": "2026-12-24T17:01:11+00:00",
     "Workday: blocked (Cloudflare 429)": "2026-12-24T04:30:59+00:00",
     "Workday: failing (error)": "2026-12-24T10:45:51+00:00"
@@ -940,7 +940,7 @@
       "empty_runs": 0,
       "failing_since": "2026-12-04T17:01:09+00:00",
       "has_returned_jobs": true,
-      "last_alert_at": "2026-12-23T21:01:22+00:00"
+      "last_alert_at": "2026-12-24T21:15:59+00:00"
     },
     "greenhouse:addepar": {
       "alerted": false,
@@ -1924,7 +1924,7 @@
       "empty_runs": 0,
       "failing_since": "2026-12-17T06:01:12+00:00",
       "has_returned_jobs": true,
-      "last_alert_at": "2026-12-23T21:01:22+00:00"
+      "last_alert_at": "2026-12-24T21:15:59+00:00"
     },
     "greenhouse:squarepoint-capital": {
       "alerted": false,
@@ -2108,7 +2108,7 @@
       "empty_runs": 0,
       "failing_since": "2026-12-01T01:15:47+00:00",
       "has_returned_jobs": true,
-      "last_alert_at": "2026-12-23T21:01:22+00:00"
+      "last_alert_at": "2026-12-24T21:15:59+00:00"
     },
     "greenhouse:xtx-markets": {
       "alerted": false,
