@@ -1,16 +1,16 @@
 {
   "backoff": {
     "apply.careers.microsoft.com": {
-      "retry_at": "2026-12-24T16:01:05+00:00",
-      "strikes": 1
+      "retry_at": "2026-12-24T17:01:09+00:00",
+      "strikes": 2
     },
     "wd1.myworkdayjobs.com": {
       "retry_at": "2026-12-24T16:31:02+00:00",
       "strikes": 7
     },
     "wd103.myworkdayjobs.com": {
-      "retry_at": "2026-12-24T10:45:48+00:00",
-      "strikes": 36
+      "retry_at": "2026-12-24T16:31:09+00:00",
+      "strikes": 1
     },
     "wd3.myworkdayjobs.com": {
       "retry_at": "2026-12-24T17:15:50+00:00",
@@ -126,6 +126,20 @@
       "rules": [
         "Allow: /FactSetCareers/",
         "Allow: /Mesh/",
+        "Disallow: /refreshFacet/"
+      ]
+    },
+    "ig.wd103.myworkdayjobs.com": {
+      "crawl_delay": null,
+      "fetched_at": "2026-12-24T16:01:00+00:00",
+      "rules": [
+        "Allow: /EXT_IG/",
+        "Allow: /EXT_360Search/",
+        "Allow: /EXT_Orion_India/",
+        "Allow: /EXT_Hays/",
+        "Allow: /EXT_MagnetMe/",
+        "Allow: /EXT_IG_Finance/",
+        "Allow: /Test_Career_Site/",
         "Disallow: /refreshFacet/"
       ]
     },
