@@ -31,7 +31,6 @@ and its trade-offs are written up in [DESIGN.md](DESIGN.md).
 | GSA Capital | General Trading & Technology Insight Programme - 2027 ✅ | London | 2026-11-15 | [Apply](https://job-boards.greenhouse.io/gsacapital/jobs/8870173002) |
 | GSA Capital | Women in Trading & Technology Insight Programme - 2027 ✅ | London | 2026-11-15 | [Apply](https://job-boards.greenhouse.io/gsacapital/jobs/8518528002) |
 | MUFG | 2027 MUFG Insight Event - Breaking Barriers: Social Mobility Insight Day (in person) | London | 2026-11-15 | [Apply](https://mufgub.wd3.myworkdayjobs.com/MUFG-Careers/job/London/XMLNAME-2027-MUFG-Insight-Event---Breaking-Barriers--Social-Mobility-Insight-Day--in-person-_10078593-WD-1) |
-| Nomura | 2027 - Discover Nomura Programme - Insight Programme ✅ | London | 2026-11-15 | [Apply](https://nomuracampus.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-4/candidate/so/pm/1/pl/1/opp/1478-2027-Discover-Nomura-Programme-Insight-Programme/en-GB) |
 
 #### Internship
 
