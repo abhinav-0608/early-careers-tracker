@@ -1,5 +1,9 @@
 {
   "backoff": {
+    "boards-api.greenhouse.io": {
+      "retry_at": "2026-12-24T11:31:33+00:00",
+      "strikes": 1
+    },
     "wd1.myworkdayjobs.com": {
       "retry_at": "2026-12-24T16:31:02+00:00",
       "strikes": 7
@@ -92,6 +96,13 @@
         "Disallow: /*/agent/",
         "Disallow: /*/ats/",
         "Disallow: /*/channel/"
+      ]
+    },
+    "boards-api.greenhouse.io": {
+      "crawl_delay": null,
+      "fetched_at": "2026-12-24T11:01:00+00:00",
+      "rules": [
+        "Disallow: /embed/"
       ]
     },
     "capitalone.wd12.myworkdayjobs.com": {
