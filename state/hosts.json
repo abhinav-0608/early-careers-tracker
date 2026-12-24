@@ -1,7 +1,7 @@
 {
   "backoff": {
-    "boards-api.greenhouse.io": {
-      "retry_at": "2026-12-24T11:31:33+00:00",
+    "apply.careers.microsoft.com": {
+      "retry_at": "2026-12-24T12:01:03+00:00",
       "strikes": 1
     },
     "wd1.myworkdayjobs.com": {
@@ -98,16 +98,9 @@
         "Disallow: /*/channel/"
       ]
     },
-    "boards-api.greenhouse.io": {
-      "crawl_delay": null,
-      "fetched_at": "2026-12-24T11:01:00+00:00",
-      "rules": [
-        "Disallow: /embed/"
-      ]
-    },
     "capitalone.wd12.myworkdayjobs.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-23T11:31:00+00:00",
+      "fetched_at": "2026-12-24T11:31:00+00:00",
       "rules": [
         "Allow: /Capital_One/",
         "Disallow: /refreshFacet/"
@@ -115,7 +108,7 @@
     },
     "careers.smartrecruiters.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-23T11:31:00+00:00",
+      "fetched_at": "2026-12-24T11:31:00+00:00",
       "rules": []
     },
     "expedia.wd108.myworkdayjobs.com": {
@@ -223,7 +216,7 @@
     },
     "www.amazon.jobs": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-23T11:31:00+00:00",
+      "fetched_at": "2026-12-24T11:31:00+00:00",
       "rules": [
         "Disallow: /internal",
         "Disallow: /en/internal",
@@ -241,7 +234,7 @@
     },
     "www.google.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-23T11:31:00+00:00",
+      "fetched_at": "2026-12-24T11:31:00+00:00",
       "rules": [
         "Disallow: /search",
         "Allow: /search/about",
