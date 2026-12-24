@@ -1,9 +1,5 @@
 {
   "backoff": {
-    "boards-api.greenhouse.io": {
-      "retry_at": "2026-12-24T10:46:11+00:00",
-      "strikes": 1
-    },
     "wd1.myworkdayjobs.com": {
       "retry_at": "2026-12-24T16:31:02+00:00",
       "strikes": 7
