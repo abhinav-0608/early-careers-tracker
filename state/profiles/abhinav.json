@@ -721,11 +721,6 @@
       "basis": "insight programme; the posting does not say otherwise",
       "status": "eligible"
     },
-    "talnet:nomura:1478": {
-      "basis": "description: \"…h achieving candidate in your first year of university or second year of a four-year cours…\"",
-      "note": "",
-      "status": "eligible"
-    },
     "workable:capula:96EBCF5617": {
       "status": "unclear"
     },
@@ -1318,7 +1313,7 @@
       "locations": [
         "London"
       ],
-      "missing_runs": 0,
+      "missing_runs": 1,
       "notified": true,
       "posted_at": null,
       "region": "uk",
