@@ -5,8 +5,8 @@
       "strikes": 10
     },
     "wd103.myworkdayjobs.com": {
-      "retry_at": "2026-12-25T05:30:55+00:00",
-      "strikes": 5
+      "retry_at": "2026-12-25T11:31:17+00:00",
+      "strikes": 6
     },
     "wd3.myworkdayjobs.com": {
       "retry_at": "2026-12-25T11:16:06+00:00",
@@ -35,7 +35,7 @@
     },
     "apple.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-24T05:31:00+00:00",
+      "fetched_at": "2026-12-25T05:31:00+00:00",
       "rules": [
         "Disallow: /*shop/browse/overlay/*",
         "Disallow: /*shop/iphone/payments/overlay/*",
@@ -158,7 +158,7 @@
     },
     "jobs.apple.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-24T05:31:00+00:00",
+      "fetched_at": "2026-12-25T05:31:00+00:00",
       "rules": []
     },
     "morganstanley.tal.net": {
@@ -200,7 +200,7 @@
     },
     "salesforce.wd12.myworkdayjobs.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-24T05:31:00+00:00",
+      "fetched_at": "2026-12-25T05:31:00+00:00",
       "rules": [
         "Allow: /External_Career_Site/",
         "Allow: /Futureforce_NewGradRoles/",
