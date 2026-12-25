@@ -4,7 +4,6 @@
     "Ashby: failing (HTTP 404)": "2026-12-25T03:01:12+00:00",
     "Ashby: returning no jobs": "2026-12-25T13:31:01+00:00",
     "Greenhouse: failing (HTTP 404)": "2026-12-24T21:15:59+00:00",
-    "Microsoft: rate limited (429)": "2026-12-24T17:01:11+00:00",
     "Workday: blocked (Cloudflare 429)": "2026-12-25T05:16:06+00:00"
   },
   "pauses": {
@@ -449,11 +448,11 @@
       "last_alert_at": null
     },
     "ashby:miro": {
-      "alerted": true,
-      "consecutive_failures": 3,
-      "empty_runs": 7,
-      "failing_since": "2026-12-25T15:30:58+00:00",
-      "has_returned_jobs": true,
+      "alerted": false,
+      "consecutive_failures": 0,
+      "empty_runs": 0,
+      "failing_since": null,
+      "has_returned_jobs": false,
       "last_alert_at": null
     },
     "ashby:mistral-ai": {
