@@ -449,9 +449,9 @@
     },
     "ashby:miro": {
       "alerted": false,
-      "consecutive_failures": 0,
-      "empty_runs": 0,
-      "failing_since": null,
+      "consecutive_failures": 1,
+      "empty_runs": 1,
+      "failing_since": "2026-12-25T13:15:44+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
     },
