@@ -4,6 +4,7 @@
     "Ashby: failing (HTTP 404)": "2026-12-25T03:01:12+00:00",
     "Ashby: returning no jobs": "2026-12-25T13:31:01+00:00",
     "Greenhouse: failing (HTTP 404)": "2026-12-24T21:15:59+00:00",
+    "Microsoft: rate limited (429)": "2026-12-25T18:01:08+00:00",
     "Workday: blocked (Cloudflare 429)": "2026-12-25T05:16:06+00:00"
   },
   "pauses": {
@@ -931,7 +932,7 @@
       "failing_since": "2026-12-25T14:31:05+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-12-25T13:31:00+00:00",
-      "last_alert_at": null
+      "last_alert_at": "2026-12-25T18:01:08+00:00"
     },
     "greenhouse:abnormal-ai": {
       "alerted": true,
@@ -2574,13 +2575,13 @@
       "last_alert_at": "2026-12-24T10:45:51+00:00"
     },
     "workday:intel": {
-      "alerted": true,
-      "consecutive_failures": 3,
+      "alerted": false,
+      "consecutive_failures": 0,
       "empty_runs": 0,
-      "failing_since": "2026-12-13T14:01:01+00:00",
+      "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-13T11:01:00+00:00",
-      "last_alert_at": "2026-12-24T04:30:59+00:00"
+      "interval_polled_at": "2026-12-25T18:01:00+00:00",
+      "last_alert_at": null
     },
     "workday:invesco": {
       "alerted": true,
