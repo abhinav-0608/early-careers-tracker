@@ -17,8 +17,8 @@
       "strikes": 11
     },
     "wd5.myworkdayjobs.com": {
-      "retry_at": "2026-12-25T07:01:07+00:00",
-      "strikes": 7
+      "retry_at": "2026-12-25T07:31:11+00:00",
+      "strikes": 1
     }
   },
   "robots": {
@@ -185,7 +185,7 @@
     },
     "nvidia.wd5.myworkdayjobs.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-24T05:31:00+00:00",
+      "fetched_at": "2026-12-25T07:01:00+00:00",
       "rules": [
         "Allow: /NVIDIAExternalCareerSite/",
         "Disallow: /NVIDIAExternalCareerSiteResearch/",
