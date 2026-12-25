@@ -450,8 +450,8 @@
     },
     "ashby:miro": {
       "alerted": true,
-      "consecutive_failures": 2,
-      "empty_runs": 2,
+      "consecutive_failures": 3,
+      "empty_runs": 3,
       "failing_since": "2026-12-25T15:30:58+00:00",
       "has_returned_jobs": true,
       "last_alert_at": null
@@ -926,8 +926,8 @@
       "last_alert_at": null
     },
     "custom:microsoft": {
-      "alerted": false,
-      "consecutive_failures": 2,
+      "alerted": true,
+      "consecutive_failures": 3,
       "empty_runs": 0,
       "failing_since": "2026-12-25T14:31:05+00:00",
       "has_returned_jobs": true,
