@@ -94,6 +94,14 @@
         "Disallow: /*/channel/"
       ]
     },
+    "capitalone.wd12.myworkdayjobs.com": {
+      "crawl_delay": null,
+      "fetched_at": "2026-12-26T05:45:00+00:00",
+      "rules": [
+        "Allow: /Capital_One/",
+        "Disallow: /refreshFacet/"
+      ]
+    },
     "careers.smartrecruiters.com": {
       "crawl_delay": null,
       "fetched_at": "2026-12-25T12:30:00+00:00",
@@ -187,6 +195,22 @@
       "fetched_at": "2026-12-25T18:31:00+00:00",
       "rules": [
         "Allow: /careers/",
+        "Disallow: /refreshFacet/"
+      ]
+    },
+    "salesforce.wd12.myworkdayjobs.com": {
+      "crawl_delay": null,
+      "fetched_at": "2026-12-26T05:45:00+00:00",
+      "rules": [
+        "Allow: /External_Career_Site/",
+        "Allow: /Futureforce_NewGradRoles/",
+        "Allow: /Mulesoft_Careersite/",
+        "Allow: /Futureforce_Internships/",
+        "Allow: /Salesforce_Research/",
+        "Allow: /Tableau/",
+        "Allow: /Datorama/",
+        "Allow: /Heroku/",
+        "Allow: /Slack/",
         "Disallow: /refreshFacet/"
       ]
     },
