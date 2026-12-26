@@ -1,12 +1,12 @@
 {
   "backoff": {
     "wd1.myworkdayjobs.com": {
-      "retry_at": "2026-12-26T05:30:59+00:00",
-      "strikes": 2
+      "retry_at": "2026-12-26T07:31:17+00:00",
+      "strikes": 3
     },
     "wd103.myworkdayjobs.com": {
-      "retry_at": "2026-12-26T05:31:01+00:00",
-      "strikes": 9
+      "retry_at": "2026-12-26T11:31:17+00:00",
+      "strikes": 10
     },
     "wd3.myworkdayjobs.com": {
       "retry_at": "2026-12-26T11:15:47+00:00",
@@ -35,7 +35,7 @@
     },
     "apple.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-25T05:31:00+00:00",
+      "fetched_at": "2026-12-26T05:31:00+00:00",
       "rules": [
         "Disallow: /*shop/browse/overlay/*",
         "Disallow: /*shop/iphone/payments/overlay/*",
@@ -94,14 +94,6 @@
         "Disallow: /*/channel/"
       ]
     },
-    "capitalone.wd12.myworkdayjobs.com": {
-      "crawl_delay": null,
-      "fetched_at": "2026-12-25T14:31:00+00:00",
-      "rules": [
-        "Allow: /Capital_One/",
-        "Disallow: /refreshFacet/"
-      ]
-    },
     "careers.smartrecruiters.com": {
       "crawl_delay": null,
       "fetched_at": "2026-12-25T12:30:00+00:00",
@@ -158,7 +150,7 @@
     },
     "jobs.apple.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-25T05:31:00+00:00",
+      "fetched_at": "2026-12-26T05:31:00+00:00",
       "rules": []
     },
     "morganstanley.tal.net": {
@@ -195,22 +187,6 @@
       "fetched_at": "2026-12-25T18:31:00+00:00",
       "rules": [
         "Allow: /careers/",
-        "Disallow: /refreshFacet/"
-      ]
-    },
-    "salesforce.wd12.myworkdayjobs.com": {
-      "crawl_delay": null,
-      "fetched_at": "2026-12-25T05:31:00+00:00",
-      "rules": [
-        "Allow: /External_Career_Site/",
-        "Allow: /Futureforce_NewGradRoles/",
-        "Allow: /Mulesoft_Careersite/",
-        "Allow: /Futureforce_Internships/",
-        "Allow: /Salesforce_Research/",
-        "Allow: /Tableau/",
-        "Allow: /Datorama/",
-        "Allow: /Heroku/",
-        "Allow: /Slack/",
         "Disallow: /refreshFacet/"
       ]
     },
