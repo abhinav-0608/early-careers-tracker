@@ -3,7 +3,6 @@
     "AMD: blocked by robots.txt": "2026-12-28T19:01:11+00:00",
     "Ashby: failing (HTTP 404)": "2026-12-28T03:15:48+00:00",
     "Greenhouse: failing (HTTP 404)": "2026-12-28T21:45:51+00:00",
-    "Microsoft: rate limited (429)": "2026-12-27T23:01:07+00:00",
     "Workday: blocked (Cloudflare 429)": "2026-12-28T11:01:12+00:00"
   },
   "pauses": {
@@ -926,7 +925,7 @@
     },
     "custom:microsoft": {
       "alerted": false,
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "empty_runs": 0,
       "failing_since": "2026-12-28T21:31:01+00:00",
       "has_returned_jobs": true,
