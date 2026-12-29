@@ -926,11 +926,11 @@
     },
     "custom:microsoft": {
       "alerted": false,
-      "consecutive_failures": 1,
+      "consecutive_failures": 0,
       "empty_runs": 0,
-      "failing_since": "2026-12-29T08:45:47+00:00",
+      "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-29T07:45:00+00:00",
+      "interval_polled_at": "2026-12-29T09:15:00+00:00",
       "last_alert_at": null
     },
     "greenhouse:abnormal-ai": {
