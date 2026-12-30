@@ -3,6 +3,7 @@
     "AMD: blocked by robots.txt": "2026-12-29T19:01:13+00:00",
     "Ashby: failing (HTTP 404)": "2026-12-29T03:15:49+00:00",
     "Greenhouse: failing (HTTP 404)": "2026-12-29T22:01:08+00:00",
+    "Microsoft: rate limited (429)": "2026-12-30T01:45:44+00:00",
     "Workday: blocked (Cloudflare 429)": "2026-12-29T11:31:08+00:00"
   },
   "pauses": {
@@ -930,7 +931,7 @@
       "failing_since": "2026-12-29T22:15:45+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-12-29T21:15:00+00:00",
-      "last_alert_at": null
+      "last_alert_at": "2026-12-30T01:45:44+00:00"
     },
     "greenhouse:abnormal-ai": {
       "alerted": true,
@@ -2293,7 +2294,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-30T00:45:00+00:00",
+      "interval_polled_at": "2026-12-30T01:45:00+00:00",
       "last_alert_at": null
     },
     "workable:hugging-face": {
@@ -2302,7 +2303,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-30T00:45:00+00:00",
+      "interval_polled_at": "2026-12-30T01:45:00+00:00",
       "last_alert_at": null
     },
     "workable:portswigger": {
@@ -2311,7 +2312,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-30T00:45:00+00:00",
+      "interval_polled_at": "2026-12-30T01:45:00+00:00",
       "last_alert_at": null
     },
     "workable:starling-bank": {
@@ -2320,7 +2321,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-30T00:45:00+00:00",
+      "interval_polled_at": "2026-12-30T01:45:00+00:00",
       "last_alert_at": null
     },
     "workable:trail-of-bits": {
@@ -2329,7 +2330,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-30T00:45:00+00:00",
+      "interval_polled_at": "2026-12-30T01:45:00+00:00",
       "last_alert_at": null
     },
     "workable:trexquant": {
@@ -2338,7 +2339,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-30T00:45:00+00:00",
+      "interval_polled_at": "2026-12-30T01:45:00+00:00",
       "last_alert_at": null
     },
     "workday:abrdn": {
