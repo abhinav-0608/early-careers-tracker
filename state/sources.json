@@ -926,11 +926,11 @@
     },
     "custom:microsoft": {
       "alerted": false,
-      "consecutive_failures": 2,
+      "consecutive_failures": 0,
       "empty_runs": 0,
-      "failing_since": "2026-12-30T13:16:05+00:00",
+      "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-30T12:15:00+00:00",
+      "interval_polled_at": "2026-12-30T14:44:00+00:00",
       "last_alert_at": null
     },
     "greenhouse:abnormal-ai": {
@@ -2432,7 +2432,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-30T11:45:00+00:00",
+      "interval_polled_at": "2026-12-30T14:44:00+00:00",
       "last_alert_at": null
     },
     "workday:cboe-global-markets": {
@@ -2757,7 +2757,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2026-12-30T11:45:00+00:00",
+      "interval_polled_at": "2026-12-30T14:44:00+00:00",
       "last_alert_at": null
     },
     "workday:samsung": {
