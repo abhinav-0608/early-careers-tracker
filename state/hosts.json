@@ -13,8 +13,8 @@
       "strikes": 5
     },
     "wd5.myworkdayjobs.com": {
-      "retry_at": "2026-12-30T12:31:24+00:00",
-      "strikes": 11
+      "retry_at": "2026-12-30T18:31:03+00:00",
+      "strikes": 12
     }
   },
   "robots": {
@@ -96,7 +96,7 @@
     },
     "careers.smartrecruiters.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-29T12:31:00+00:00",
+      "fetched_at": "2026-12-30T12:31:00+00:00",
       "rules": []
     },
     "expedia.wd108.myworkdayjobs.com": {
@@ -228,7 +228,7 @@
     },
     "www.amazon.jobs": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-29T12:31:00+00:00",
+      "fetched_at": "2026-12-30T12:31:00+00:00",
       "rules": [
         "Disallow: /internal",
         "Disallow: /en/internal",
@@ -246,7 +246,7 @@
     },
     "www.google.com": {
       "crawl_delay": null,
-      "fetched_at": "2026-12-29T12:31:00+00:00",
+      "fetched_at": "2026-12-30T12:31:00+00:00",
       "rules": [
         "Disallow: /search",
         "Allow: /search/about",
