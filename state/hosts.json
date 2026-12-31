@@ -121,20 +121,6 @@
         "Disallow: /refreshFacet/"
       ]
     },
-    "ig.wd103.myworkdayjobs.com": {
-      "crawl_delay": null,
-      "fetched_at": "2026-12-24T16:01:00+00:00",
-      "rules": [
-        "Allow: /EXT_IG/",
-        "Allow: /EXT_360Search/",
-        "Allow: /EXT_Orion_India/",
-        "Allow: /EXT_Hays/",
-        "Allow: /EXT_MagnetMe/",
-        "Allow: /EXT_IG_Finance/",
-        "Allow: /Test_Career_Site/",
-        "Disallow: /refreshFacet/"
-      ]
-    },
     "intel.wd1.myworkdayjobs.com": {
       "crawl_delay": null,
       "fetched_at": "2026-12-29T05:31:00+00:00",
