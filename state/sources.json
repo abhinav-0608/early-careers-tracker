@@ -1,10 +1,11 @@
 {
   "alert_groups": {
-    "AMD: blocked by robots.txt": "2026-12-30T19:15:47+00:00",
+    "AMD: blocked by robots.txt": "2026-12-31T19:15:59+00:00",
     "Ashby: failing (HTTP 404)": "2026-12-31T03:31:02+00:00",
     "Greenhouse: failing (HTTP 404)": "2026-12-30T22:01:09+00:00",
     "Microsoft: rate limited (429)": "2026-12-31T12:45:47+00:00",
-    "Workday: blocked (Cloudflare 429)": "2026-12-31T11:45:46+00:00"
+    "Workday: blocked (Cloudflare 429)": "2026-12-31T11:45:46+00:00",
+    "tal.net: failing (error)": "2026-12-31T19:15:59+00:00"
   },
   "pauses": {
     "workday": {
@@ -887,7 +888,7 @@
       "failing_since": "2026-12-17T17:01:10+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-12-17T16:01:00+00:00",
-      "last_alert_at": "2026-12-30T19:15:47+00:00"
+      "last_alert_at": "2026-12-31T19:15:59+00:00"
     },
     "custom:apple": {
       "alerted": false,
@@ -2265,12 +2266,12 @@
       "last_alert_at": null
     },
     "talnet:jefferies": {
-      "alerted": false,
-      "consecutive_failures": 1,
+      "alerted": true,
+      "consecutive_failures": 2,
       "empty_runs": 0,
       "failing_since": "2026-12-31T19:01:13+00:00",
       "has_returned_jobs": true,
-      "last_alert_at": null
+      "last_alert_at": "2026-12-31T19:15:59+00:00"
     },
     "talnet:morgan-stanley": {
       "alerted": false,
