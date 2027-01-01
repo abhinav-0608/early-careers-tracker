@@ -1,5 +1,9 @@
 {
   "backoff": {
+    "apply.workable.com": {
+      "retry_at": "2027-01-01T02:01:27+00:00",
+      "strikes": 1
+    },
     "wd1.myworkdayjobs.com": {
       "retry_at": "2027-01-01T07:30:50+00:00",
       "strikes": 13
