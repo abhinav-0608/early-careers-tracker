@@ -4,7 +4,6 @@
     "Ashby: failing (HTTP 404)": "2027-01-02T03:46:37+00:00",
     "Greenhouse: failing (HTTP 404)": "2027-01-01T22:15:46+00:00",
     "Microsoft: rate limited (429)": "2027-01-01T14:15:43+00:00",
-    "Workday: blocked (Cloudflare 429)": "2027-01-01T12:01:04+00:00",
     "Workday: blocked by robots.txt": "2027-01-02T08:00:59+00:00",
     "Workday: failing (HTTP 303)": "2027-01-02T08:00:59+00:00",
     "Workday: failing (error)": "2027-01-01T23:45:42+00:00",
