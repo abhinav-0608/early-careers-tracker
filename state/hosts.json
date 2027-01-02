@@ -1,8 +1,8 @@
 {
   "backoff": {
     "apply.careers.microsoft.com": {
-      "retry_at": "2027-01-02T11:15:43+00:00",
-      "strikes": 1
+      "retry_at": "2027-01-02T12:15:58+00:00",
+      "strikes": 2
     },
     "wd1.myworkdayjobs.com": {
       "retry_at": "2027-01-02T13:01:01+00:00",
@@ -13,8 +13,8 @@
       "strikes": 5
     },
     "wd3.myworkdayjobs.com": {
-      "retry_at": "2027-01-02T11:15:41+00:00",
-      "strikes": 7
+      "retry_at": "2027-01-02T11:45:58+00:00",
+      "strikes": 1
     },
     "wd5.myworkdayjobs.com": {
       "retry_at": "2027-01-02T11:30:55+00:00",
@@ -217,7 +217,7 @@
     },
     "sec.wd3.myworkdayjobs.com": {
       "crawl_delay": null,
-      "fetched_at": "2027-01-01T09:45:00+00:00",
+      "fetched_at": "2027-01-02T11:15:00+00:00",
       "rules": [
         "Allow: /Samsung_Careers/",
         "Allow: /Samsung_Jobs/",
