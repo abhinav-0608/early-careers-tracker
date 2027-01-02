@@ -1,8 +1,8 @@
 {
   "backoff": {
     "wd1.myworkdayjobs.com": {
-      "retry_at": "2027-01-02T10:00:55+00:00",
-      "strikes": 1
+      "retry_at": "2027-01-02T11:01:02+00:00",
+      "strikes": 2
     },
     "wd103.myworkdayjobs.com": {
       "retry_at": "2027-01-02T15:01:25+00:00",
