@@ -4,6 +4,7 @@
     "Ashby: failing (HTTP 404)": "2027-01-02T03:46:37+00:00",
     "Greenhouse: failing (HTTP 404)": "2027-01-01T22:15:46+00:00",
     "Microsoft: rate limited (429)": "2027-01-01T14:15:43+00:00",
+    "Workday: blocked (Cloudflare 429)": "2027-01-02T12:15:42+00:00",
     "Workday: blocked by robots.txt": "2027-01-02T08:00:59+00:00",
     "Workday: failing (HTTP 303)": "2027-01-02T08:00:59+00:00",
     "Workday: failing (error)": "2027-01-01T23:45:42+00:00",
@@ -929,11 +930,11 @@
     },
     "custom:microsoft": {
       "alerted": false,
-      "consecutive_failures": 2,
+      "consecutive_failures": 0,
       "empty_runs": 0,
-      "failing_since": "2027-01-02T10:45:43+00:00",
+      "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2027-01-02T09:45:00+00:00",
+      "interval_polled_at": "2027-01-02T12:15:00+00:00",
       "last_alert_at": null
     },
     "greenhouse:abnormal-ai": {
@@ -2297,7 +2298,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2027-01-02T11:15:00+00:00",
+      "interval_polled_at": "2027-01-02T12:15:00+00:00",
       "last_alert_at": null
     },
     "workable:hugging-face": {
@@ -2306,7 +2307,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2027-01-02T11:15:00+00:00",
+      "interval_polled_at": "2027-01-02T12:15:00+00:00",
       "last_alert_at": null
     },
     "workable:portswigger": {
@@ -2315,7 +2316,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2027-01-02T11:15:00+00:00",
+      "interval_polled_at": "2027-01-02T12:15:00+00:00",
       "last_alert_at": null
     },
     "workable:starling-bank": {
@@ -2324,7 +2325,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2027-01-02T11:15:00+00:00",
+      "interval_polled_at": "2027-01-02T12:15:00+00:00",
       "last_alert_at": null
     },
     "workable:trail-of-bits": {
@@ -2333,7 +2334,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2027-01-02T11:15:00+00:00",
+      "interval_polled_at": "2027-01-02T12:15:00+00:00",
       "last_alert_at": null
     },
     "workable:trexquant": {
@@ -2342,7 +2343,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2027-01-02T11:15:00+00:00",
+      "interval_polled_at": "2027-01-02T12:15:00+00:00",
       "last_alert_at": null
     },
     "workday:abrdn": {
@@ -2351,7 +2352,7 @@
       "empty_runs": 0,
       "failing_since": "2026-11-16T07:01:09+00:00",
       "has_returned_jobs": true,
-      "last_alert_at": "2026-12-25T05:16:06+00:00"
+      "last_alert_at": "2027-01-02T12:15:42+00:00"
     },
     "workday:adobe": {
       "alerted": true,
@@ -2376,7 +2377,7 @@
       "empty_runs": 0,
       "failing_since": "2026-11-16T07:01:09+00:00",
       "has_returned_jobs": true,
-      "last_alert_at": "2026-12-25T05:16:06+00:00"
+      "last_alert_at": "2027-01-02T12:15:42+00:00"
     },
     "workday:barclays": {
       "alerted": true,
@@ -2385,7 +2386,7 @@
       "failing_since": "2026-11-16T07:30:55+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-11-16T06:15:00+00:00",
-      "last_alert_at": "2026-12-25T05:16:06+00:00"
+      "last_alert_at": "2027-01-02T12:15:42+00:00"
     },
     "workday:blackrock": {
       "alerted": true,
@@ -2419,7 +2420,7 @@
       "empty_runs": 0,
       "failing_since": "2026-11-16T07:01:09+00:00",
       "has_returned_jobs": true,
-      "last_alert_at": "2026-12-25T05:16:06+00:00"
+      "last_alert_at": "2027-01-02T12:15:42+00:00"
     },
     "workday:capital-group": {
       "alerted": true,
@@ -2479,7 +2480,7 @@
       "failing_since": "2026-11-16T07:30:55+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-11-16T06:15:00+00:00",
-      "last_alert_at": "2026-12-25T05:16:06+00:00"
+      "last_alert_at": "2027-01-02T12:15:42+00:00"
     },
     "workday:expedia": {
       "alerted": false,
@@ -2514,7 +2515,7 @@
       "empty_runs": 0,
       "failing_since": "2026-11-16T07:01:09+00:00",
       "has_returned_jobs": true,
-      "last_alert_at": "2026-12-25T05:16:06+00:00"
+      "last_alert_at": "2027-01-02T12:15:42+00:00"
     },
     "workday:fidelity-investments": {
       "alerted": true,
@@ -2608,7 +2609,7 @@
       "empty_runs": 0,
       "failing_since": "2026-11-16T07:01:09+00:00",
       "has_returned_jobs": true,
-      "last_alert_at": "2026-12-25T05:16:06+00:00"
+      "last_alert_at": "2027-01-02T12:15:42+00:00"
     },
     "workday:lseg": {
       "alerted": true,
@@ -2617,7 +2618,7 @@
       "failing_since": "2026-11-16T07:01:09+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-11-16T06:15:00+00:00",
-      "last_alert_at": "2026-12-25T05:16:06+00:00"
+      "last_alert_at": "2027-01-02T12:15:42+00:00"
     },
     "workday:macquarie": {
       "alerted": true,
@@ -2625,7 +2626,7 @@
       "empty_runs": 0,
       "failing_since": "2026-11-16T07:01:09+00:00",
       "has_returned_jobs": true,
-      "last_alert_at": "2026-12-25T05:16:06+00:00"
+      "last_alert_at": "2027-01-02T12:15:42+00:00"
     },
     "workday:mandg": {
       "alerted": true,
@@ -2633,7 +2634,7 @@
       "empty_runs": 0,
       "failing_since": "2026-11-16T07:01:09+00:00",
       "has_returned_jobs": true,
-      "last_alert_at": "2026-12-25T05:16:06+00:00"
+      "last_alert_at": "2027-01-02T12:15:42+00:00"
     },
     "workday:mastercard": {
       "alerted": true,
@@ -2676,7 +2677,7 @@
       "failing_since": "2026-11-16T07:01:09+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-11-16T06:15:00+00:00",
-      "last_alert_at": "2026-12-25T05:16:06+00:00"
+      "last_alert_at": "2027-01-02T12:15:42+00:00"
     },
     "workday:nasdaq": {
       "alerted": true,
@@ -2744,7 +2745,7 @@
       "empty_runs": 0,
       "failing_since": "2026-11-16T07:01:09+00:00",
       "has_returned_jobs": true,
-      "last_alert_at": "2026-12-25T05:16:06+00:00"
+      "last_alert_at": "2027-01-02T12:15:42+00:00"
     },
     "workday:sailpoint": {
       "alerted": true,
@@ -2770,7 +2771,7 @@
       "failing_since": "2026-11-16T07:30:55+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-11-16T06:15:00+00:00",
-      "last_alert_at": "2026-12-25T05:16:06+00:00"
+      "last_alert_at": "2027-01-02T12:15:42+00:00"
     },
     "workday:santander-uk": {
       "alerted": true,
@@ -2779,7 +2780,7 @@
       "failing_since": "2026-11-16T07:01:09+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-11-16T06:15:00+00:00",
-      "last_alert_at": "2026-12-25T05:16:06+00:00"
+      "last_alert_at": "2027-01-02T12:15:42+00:00"
     },
     "workday:snap": {
       "alerted": true,
@@ -2832,7 +2833,7 @@
       "failing_since": "2026-11-16T07:01:09+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2026-11-16T06:15:00+00:00",
-      "last_alert_at": "2026-12-25T05:16:06+00:00"
+      "last_alert_at": "2027-01-02T12:15:42+00:00"
     },
     "workday:trellix": {
       "alerted": true,
@@ -2848,7 +2849,7 @@
       "empty_runs": 0,
       "failing_since": "2026-11-16T07:01:09+00:00",
       "has_returned_jobs": true,
-      "last_alert_at": "2026-12-25T05:16:06+00:00"
+      "last_alert_at": "2027-01-02T12:15:42+00:00"
     },
     "workday:vanguard": {
       "alerted": true,
