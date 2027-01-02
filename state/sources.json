@@ -2488,7 +2488,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2027-01-02T06:30:00+00:00",
+      "interval_polled_at": "2027-01-02T09:30:00+00:00",
       "last_alert_at": null
     },
     "workday:f5": {
@@ -2506,7 +2506,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2027-01-02T06:30:00+00:00",
+      "interval_polled_at": "2027-01-02T09:30:00+00:00",
       "last_alert_at": null
     },
     "workday:fidelity-international": {
@@ -2579,9 +2579,9 @@
     },
     "workday:intel": {
       "alerted": false,
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "empty_runs": 0,
-      "failing_since": null,
+      "failing_since": "2027-01-02T09:30:55+00:00",
       "has_returned_jobs": true,
       "interval_polled_at": "2027-01-02T06:01:00+00:00",
       "last_alert_at": null
@@ -2720,7 +2720,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2027-01-02T06:30:00+00:00",
+      "interval_polled_at": "2027-01-02T09:30:00+00:00",
       "last_alert_at": null
     },
     "workday:proofpoint": {
