@@ -5,7 +5,7 @@
       "strikes": 3
     },
     "wd1.myworkdayjobs.com": {
-      "retry_at": "2027-01-02T08:00:57+00:00",
+      "retry_at": "2027-01-02T08:30:59+00:00",
       "strikes": 1
     },
     "wd103.myworkdayjobs.com": {
@@ -17,8 +17,8 @@
       "strikes": 7
     },
     "wd5.myworkdayjobs.com": {
-      "retry_at": "2027-01-02T08:01:01+00:00",
-      "strikes": 5
+      "retry_at": "2027-01-02T08:30:59+00:00",
+      "strikes": 1
     }
   },
   "robots": {
@@ -90,6 +90,11 @@
         "Disallow: /*/channel/"
       ]
     },
+    "broadcom.wd1.myworkdayjobs.com": {
+      "crawl_delay": null,
+      "fetched_at": "2027-01-02T08:00:00+00:00",
+      "rules": []
+    },
     "capitalone.wd12.myworkdayjobs.com": {
       "crawl_delay": null,
       "fetched_at": "2027-01-01T08:45:00+00:00",
@@ -101,6 +106,11 @@
     "careers.smartrecruiters.com": {
       "crawl_delay": null,
       "fetched_at": "2027-01-01T12:45:00+00:00",
+      "rules": []
+    },
+    "cisco.wd5.myworkdayjobs.com": {
+      "crawl_delay": null,
+      "fetched_at": "2027-01-02T08:00:00+00:00",
       "rules": []
     },
     "expedia.wd108.myworkdayjobs.com": {
@@ -214,6 +224,11 @@
         "Allow: /Samsung_Suggestion/",
         "Disallow: /refreshFacet/"
       ]
+    },
+    "snapchat.wd1.myworkdayjobs.com": {
+      "crawl_delay": null,
+      "fetched_at": "2027-01-02T08:00:00+00:00",
+      "rules": []
     },
     "sonyglobal.wd1.myworkdayjobs.com": {
       "crawl_delay": null,
