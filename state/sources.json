@@ -879,7 +879,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2027-01-01T23:45:00+00:00",
+      "interval_polled_at": "2027-01-02T00:45:00+00:00",
       "last_alert_at": null
     },
     "custom:amd": {
@@ -897,7 +897,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2027-01-01T23:45:00+00:00",
+      "interval_polled_at": "2027-01-02T00:45:00+00:00",
       "last_alert_at": null
     },
     "custom:google": {
@@ -906,7 +906,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2027-01-01T23:45:00+00:00",
+      "interval_polled_at": "2027-01-02T00:45:00+00:00",
       "last_alert_at": null
     },
     "custom:google-deepmind": {
@@ -915,7 +915,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": false,
-      "interval_polled_at": "2027-01-01T23:45:00+00:00",
+      "interval_polled_at": "2027-01-02T00:45:00+00:00",
       "last_alert_at": null
     },
     "custom:hsbc": {
@@ -2237,7 +2237,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2027-01-01T23:45:00+00:00",
+      "interval_polled_at": "2027-01-02T00:45:00+00:00",
       "last_alert_at": null
     },
     "smartrecruiters:canva": {
@@ -2246,7 +2246,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2027-01-01T23:45:00+00:00",
+      "interval_polled_at": "2027-01-02T00:45:00+00:00",
       "last_alert_at": null
     },
     "smartrecruiters:servicenow": {
@@ -2255,7 +2255,7 @@
       "empty_runs": 0,
       "failing_since": null,
       "has_returned_jobs": true,
-      "interval_polled_at": "2027-01-01T23:45:00+00:00",
+      "interval_polled_at": "2027-01-02T00:45:00+00:00",
       "last_alert_at": null
     },
     "talnet:bank-of-america": {
