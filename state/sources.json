@@ -2576,8 +2576,8 @@
       "last_alert_at": "2027-01-01T23:45:42+00:00"
     },
     "workday:intel": {
-      "alerted": false,
-      "consecutive_failures": 2,
+      "alerted": true,
+      "consecutive_failures": 3,
       "empty_runs": 0,
       "failing_since": "2027-01-01T14:01:08+00:00",
       "has_returned_jobs": true,
